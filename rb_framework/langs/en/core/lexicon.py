@@ -43,6 +43,7 @@ def W():
         import warnings, wn
         warnings.filterwarnings('ignore')
         wn.config.data_directory = os.path.join(_DATA, 'derived', 'wn')
+        wn.config.allow_multithreading = True                    # one cached connection, used by every request thread of a server (read only)
         _W = wn.Wordnet(OEWN)
     return _W
 
