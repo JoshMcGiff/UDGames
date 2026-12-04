@@ -1,0 +1,33 @@
+# 06_ellipsis / nbar_ellipsis: when the noun after a quantifier is elided, an adjective cannot be left behind it.
+- id: ellipsis.adjective_without_noun
+  level: soft
+  phenomenon: 06_ellipsis
+  feature: nbar_ellipsis
+  origin: y4
+  status: new
+  statement: "A noun can be elided after a quantifier (five, many, a lot), but not when an adjective is left stranded at the end (*… many rough.)."
+  good: {text: "Dawn's ex-husband wasn't going to one rough grocery store and Becca wasn't going to many.", split: BLiMP dev}
+  bad: {text: "Dawn's ex-husband wasn't going to one grocery store and Becca wasn't going to many rough.", split: BLiMP dev}
+  blimp: [ellipsis_n_bar_1, ellipsis_n_bar_2]
+  kind: sequence
+  seq:
+    - {form_in: qnum}
+    - {upos: ADJ}
+    - {form: ['.', '?', '!'], sentence_final: true}
+  msg: "'{self}' + adjective with the noun dropped"
+- id: ellipsis.participle_without_noun
+  level: hard
+  phenomenon: 06_ellipsis
+  feature: nbar_ellipsis
+  origin: y4
+  status: new
+  statement: "The same with an adjectival word the parser does not tag ADJ (a participle or comparative): it cannot be stranded by an elided noun."
+  good: {text: "Some guests saw three injured dogs and Mary saw two.", split: constructed}
+  bad: {text: "Some guests saw three dogs and Mary saw two injured.", split: constructed}
+  blimp: [ellipsis_n_bar_1, ellipsis_n_bar_2]
+  kind: sequence
+  seq:
+    - {form_in: qnum}
+    - {tag: [JJ, JJR, VBN], not: {upos: ADJ}}
+    - {form: ['.', '?', '!'], sentence_final: true}
+  msg: "'{self}' + adjective with the noun dropped"

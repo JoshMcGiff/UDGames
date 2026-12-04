@@ -1,0 +1,51 @@
+# 16_pronoun_case / pronoun_case: subject vs object forms of personal pronouns (beyond BLiMP: everyday learner errors).
+- id: pronoun.object_form_as_subject
+  level: hard
+  phenomenon: 16_pronoun_case
+  feature: pronoun_case
+  origin: y4
+  status: new
+  statement: "The subject of a finite verb takes the subject form (he went, not him went)."
+  good: {text: "He went home.", split: constructed}
+  bad: {text: "Him went home.", split: constructed}
+  blimp: []
+  match: {form_in: obj_pron, dep: nsubj}
+  target: head
+  target_match: {tag: [VBZ, VBP, VBD, MD]}
+  exempt:
+    - {before_self: {form: [and, or]}}                      # 'me and him went' is colloquial: leave to the soft layer
+    - {after_self: {form: [and, or]}}
+  flag: {always: true}
+  msg: "'{self} {target}': use the subject form of the pronoun"
+- id: pronoun.subject_form_after_verb
+  level: hard
+  phenomenon: 16_pronoun_case
+  feature: pronoun_case
+  origin: y4
+  status: new
+  statement: "The object of a verb takes the object form (saw her, not saw she)."
+  good: {text: "I saw her yesterday.", split: constructed}
+  bad: {text: "I saw she yesterday.", split: constructed}
+  blimp: []
+  match: {form_in: subj_pron, dep: [obj, iobj]}
+  target: head
+  target_match: {upos: VERB}
+  flag: {always: true}
+  msg: "'{target} {self}': use the object form of the pronoun"
+- id: pronoun.subject_form_after_preposition
+  level: hard
+  phenomenon: 16_pronoun_case
+  feature: pronoun_case
+  origin: y4
+  status: new
+  statement: "The object of a preposition takes the object form (with him, not with he)."
+  good: {text: "I went with him.", split: constructed}
+  bad: {text: "I went with he.", split: constructed}
+  blimp: []
+  kind: sequence
+  seq:
+    - {upos: ADP, not: {form: [than, as, but, like, except, including]}}
+    - {form_in: subj_pron, not: {form: i}}
+  exempt:
+    - {target: {dep: [nsubj, nsubj:pass]}}                   # 'because he ...', 'after they left'
+  msg: "'{self} {target}': use the object form of the pronoun after a preposition"

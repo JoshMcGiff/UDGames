@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# generated: merged parse cache (rebuilt from project_dir on every run)
+rb_framework/langs/*/cache/_rb_parse_cache.json
+
+# build output
+rb_framework/build/
+rb_framework/*.egg-info/
+rb_framework/dist/
+.pytest_cache/
+
+# baseline outputs hold benchmark sentences: never commit them
+rb_framework/langs/*/tools/baselines/out/
+
+# generated: parser caches of a pack (langs/<code>/cache/, docs/language-pack-spec.md: not versioned)
+rb_framework/langs/*/cache/*.pkl

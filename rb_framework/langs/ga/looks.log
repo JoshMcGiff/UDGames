@@ -1,0 +1,5 @@
+look #1 2026-11-27 21:52 baseline=rulebank-ca68b7ec52 both=188/259 (72.6%) FA=9
+look #2 2026-11-27 21:52 baseline=gramadoir-0.70-all both=119/259 (45.9%) FA=48
+look #3 2026-11-27 21:52 baseline=gramadoir-0.70-grammar both=83/259 (32.0%) FA=14
+look #4 2026-11-27 21:53 baseline=llm-Meta-Llama-3-8B-Instruct-8bit-single both=53/259 (20.5%) FA=128
+look #5 2026-11-27 21:53 baseline=llm-Meta-Llama-3-8B-Instruct-8bit-forced both=90/259 (34.7%) FA=169

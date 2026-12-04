@@ -1,0 +1,8 @@
+look #1 2026-11-26 18:09 version=11f70e0dbd both=8494/16750 (50.7%) FA=234
+# looks #2 and #3 were made while the bank was developed in an earlier development repository (same benchmark split),
+# before it moved here. #2: WordNet 3.0 lexicon; #3: VerbNet 3.4 + Open English WordNet 2024 (the hash of #3 did not yet cover
+# grammar.py / lex.py / the lexicon, so it repeats #2's). The pack moved here = #3's rules + 8 rules from dev error analysis
+# (dev 87.1%, test 86.7%), split into 46 rules by feature; no val look has been made on it yet.
+look #2 2026-12-01 12:03 version=51ecd4e268 both=14224/16750 (84.9%) FA=420
+look #3 2026-12-01 15:00 version=51ecd4e268 both=14272/16750 (85.2%) FA=452
+look #4 2026-12-02 17:25 version=ee4586fc6f both=14502/16750 (86.6%) FA=455

@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "check-response.schema.json",
+  "title": "check() result / POST /check 200 response",
+  "type": "object",
+  "required": [
+    "api_version",
+    "pack",
+    "pack_version",
+    "text",
+    "verdict",
+    "flags"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "api_version": {
+      "const": "2"
+    },
+    "pack": {
+      "type": "string",
+      "description": "the code of the pack that checked the text (lang.yaml code)"
+    },
+    "pack_version": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{10}$",
+      "description": "the pack's rules version (the hash validate and looks.log record)"
+    },
+    "text": {
+      "type": "string",
+      "description": "the text as received"
+    },
+    "verdict": {
+      "enum": [
+        "error",
+        "hint",
+        "ok"
+      ],
+      "description": "error: at least one hard flag; hint: flags, all soft; ok: no flags"
+    },
+    "flags": {
+      "type": "array",
+      "description": "in the order the rules run; a rule that fails at two places appears twice",
+      "items": {
+        "type": "object",
+        "required": [
+          "rule",
+          "level",
+          "message",
+          "tier",
+          "explanation"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "rule": {
+            "type": "string",
+            "description": "the rule id, e.g. adverb.stray_lenition"
+          },
+          "level": {
+            "enum": [
+              "hard",
+              "soft"
+            ],
+            "description": "hard: an error; soft: a hint (the rule is less certain)"
+          },
+          "message": {
+            "type": "string",
+            "description": "about this sentence: what is wrong here"
+          },
+          "tier": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "the rule's difficulty tier, one of the pack's tiers (GET /health, info()); null if the rule has none. Assigned by the authors; not validated against learner data or reviewed by a teacher"
+          },
+          "explanation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "about the rule: its one-sentence description, for feedback; null if the pack has none"
+          }
+        }
+      }
+    }
+  }
+}

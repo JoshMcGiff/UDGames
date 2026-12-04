@@ -1,0 +1,77 @@
+# An Gramadoir message types -> grammar | lexical, for gramadoir_baseline.py --mode grammar. FIXED: decided from dev only.
+#   grammar  a message about a word in its context: mutations and prefixes, agreement, case, the article, the verb form,
+#            the particle or word the context needs (BACHOIR), an unusual word combination (CUPLA), a set phrase (INPHRASE)
+#   lexical  a message about a word on its own: unknown, misspelt (MICHEART), non-standard, rare, wrongly derived,
+#            foreign-looking letters (GRAM), a repeated word (DUBAILTE)
+# Every type in the catalogue of Lingua::GA::Gramadoir 0.70 (messages.hash) is listed, classed by its meaning. The ones
+# whose meaning is mixed (BACHOIR, CUPLA, INPHRASE, SYNTHETIC, NOSUBJ, MICHEART, DUBAILTE) were decided by reading their
+# dev hits (gramadoir_baseline.py --type-stats); the counts below are pairs on dev (bad sentence / good sentence).
+# Not tuned for score; not to be changed after a val run.
+type	class	dev_bad	dev_good	catalogue message
+ABSOLUTE	grammar	3	1	Unnecessary use of the dependent form of the verb
+AIDIOLRA	grammar	0	0	Plural adjective required
+ANAITHNID	lexical	77	14	Unknown word
+ANKOTHVOS	lexical	0	0	Unknown word
+BACHOIR	grammar	69	17	You should use /X/ here instead
+BADART	grammar	0	0	Unnecessary use of the definite article
+BREISCHEIM	grammar	9	1	Comparative adjective required
+CAIGHDEAN	lexical	44	22	Non-standard form of /X/
+CAIGHMOIRF	lexical	2	1	Derived from a non-standard form of /X/
+CASE	grammar	0	0	Case disagreement
+CLAOCHLU	grammar	6	2	Initial mutation missing
+COMHCHAIGH	lexical	5	1	Not in database but may be a non-standard compound /X/?
+COMHFHOCAL	lexical	18	6	Not in database but may be a compound /X/?
+CONDITIONAL	grammar	0	0	You should use the conditional here
+CUPLA	grammar	3	2	Unusual combination of words
+DROCHMHOIRF	lexical	7	2	Derived incorrectly from the root /X/
+DUBAILTE	lexical	1	1	Repeated word
+EWNHEANS	grammar	0	0	You should use /X/ here instead
+GENDER	grammar	0	0	Gender disagreement
+GENITIVE	grammar	3	1	The genitive case is required here
+GENRE	grammar	0	0	Gender disagreement
+GRAM	lexical	32	4	Possibly a foreign word (the sequence /X/ is highly improbable)
+INPHRASE	grammar	4	2	Usually used in the set phrase /X/
+IOLRA	grammar	0	0	The plural form is required here
+IONADAI	lexical	0	0	Valid word but /X/ is more common
+KESUNYANS	grammar	0	0	Unusual combination of words
+LLAES	grammar	0	0	Aspirate mutation missing
+MICHEART	lexical	17	14	Do you mean /X/?
+MIMHOIRF	lexical	1	2	Derived form of common misspelling /X/?
+MOIRF	lexical	10	8	Not in database but apparently formed from the root /X/
+MOLADH	lexical	0	0	Unknown word: /X/?
+NAMMENOWGH	lexical	0	0	Valid word but extremely rare in actual usage. Is this the word you want?
+NEAMHCHOIT	lexical	19	22	Valid word but extremely rare in actual usage. Is this the word you want?
+NEEDART	grammar	4	1	Definite article required
+NESSATREYLYANS	grammar	0	0	Second (soft) mutation missing
+NIAITCH	grammar	5	1	Unnecessary prefix /h/
+NIBEE	grammar	0	0	Unnecessary prefix /b'/
+NICLAOCHLU	grammar	2	0	Unnecessary initial mutation
+NIDARASEIMHIU	grammar	0	0	The second lenition is unnecessary
+NIDEE	grammar	5	0	Unnecessary prefix /d'/
+NIGA	grammar	0	0	The word /X/ is not needed
+NISEIMHIU	grammar	39	3	Unnecessary lenition
+NITEE	grammar	2	0	Unnecessary prefix /t/
+NIURU	grammar	24	3	Unnecessary eclipsis
+NODATIVE	grammar	1	3	The dative is used only in special phrases
+NOGENITIVE	grammar	5	2	Unnecessary use of the genitive case
+NOMBRE	grammar	0	0	Number disagreement
+NOSUBJ	grammar	3	0	It seems unlikely that you intended to use the subjunctive here
+NUMBER	grammar	0	0	Number disagreement
+ONEART	grammar	0	0	No need for the first definite article
+PESWARATREYLYANS	grammar	0	0	Fourth (hard) mutation missing
+PREFIXD	grammar	11	1	Prefix /d'/ missing
+PREFIXH	grammar	15	0	Prefix /h/ missing
+PREFIXT	grammar	2	2	Prefix /t/ missing
+PRESENT	grammar	0	0	You should use the present tense here
+PYMPESTREYLYANS	grammar	0	0	Fifth (mixed) mutation missing
+PYMPESTREYLYANSTH	grammar	0	0	Fifth (mixed) mutation after 'th missing
+RELATIVE	grammar	0	0	The dependent form of the verb is required here
+SEIMHIU	grammar	50	9	Lenition missing
+SYNTHETIC	grammar	3	1	The synthetic (combined) form, ending in /X/, is often used here
+TRESSATREYLYANS	grammar	0	0	Third (breathed) mutation missing
+UATHA	grammar	2	1	The singular form is required here
+UNCOMMON	lexical	0	0	Valid word but extremely rare in actual usage. Is this the word you want?
+UNKNOWN	lexical	0	0	Unknown word
+URU	grammar	46	1	Eclipsis missing
+VOWELHARMONY	grammar	0	0	This word violates the rules of Igbo vowel harmony
+WEAKSEIMHIU	grammar	0	1	Often the preposition /X/ causes lenition, but this case is unclear

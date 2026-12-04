@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "udgames"
+version = "0.1.0"
+description = "A language-independent rule bank for minimal-pair grammar checking over Universal Dependencies"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"                          # the code and the rules; data is not part of the package (README.md, "Licence")
+license-files = ["LICENSE"]
+dependencies = ["PyYAML>=6"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.optional-dependencies]
+stanza = ["stanza"]                      # live parsing for packs with parser backend stanza, and ga for texts not in its parse cache
+spacy = ["spacy"]                        # parser backend spacy
+en = ["stanza", "lemminflect", "wn"]     # what langs/en imports: Stanza (parser), lemminflect (inflections), wn (Open English WordNet)
+test = ["pytest>=7", "jsonschema>=4"]
+
+[project.scripts]
+udgames = "udgames.validate:main"
+
+[tool.setuptools]
+packages = ["udgames"]                   # the engine only: language packs (langs/<code>) are folders the engine loads, not modules
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["golden: runs a whole pack against its saved flags (needs the pack's data: udgames fetch-data <pack>)"]

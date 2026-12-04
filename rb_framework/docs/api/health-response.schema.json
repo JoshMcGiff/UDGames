@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "health-response.schema.json",
+  "title": "GET /health 200 response",
+  "type": "object",
+  "required": [
+    "status",
+    "api_version",
+    "pack",
+    "pack_version",
+    "max_chars",
+    "tiers"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "status": {
+      "const": "ok"
+    },
+    "api_version": {
+      "const": "2"
+    },
+    "pack": {
+      "type": "string"
+    },
+    "pack_version": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{10}$"
+    },
+    "max_chars": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "tiers": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "description": "the pack's difficulty tiers, easiest first; null if the pack has none"
+    }
+  }
+}

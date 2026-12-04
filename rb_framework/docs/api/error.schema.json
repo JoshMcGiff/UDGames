@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "error.schema.json",
+  "title": "any 4xx / 5xx response",
+  "type": "object",
+  "required": [
+    "api_version",
+    "error"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "api_version": {
+      "const": "2"
+    },
+    "error": {
+      "type": "object",
+      "required": [
+        "code",
+        "message"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "bad_request",
+            "wrong_pack",
+            "not_found",
+            "method_not_allowed",
+            "too_large",
+            "unsupported_media_type",
+            "internal"
+          ]
+        },
+        "message": {
+          "type": "string",
+          "description": "for people; do not parse it"
+        }
+      }
+    }
+  }
+}

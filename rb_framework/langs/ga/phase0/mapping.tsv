@@ -1,0 +1,441 @@
+rule_id	level	current_family	proposed_phenomenon	proposed_feature	proposed_file	placement_confidence	evidence_count	evidence_total	confidence	origin	dev_phenomena	dev_top_labels	idt_hits	note
+mined.case.ADP.NOUN.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			18	
+mined.nmod.NOUN.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			42	
+mined.det.DET.NOUN.Art.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.amod.ADJ.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			9	
+mined.nsubj.NOUN.VERB.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.xcomp.NOUN.VERB.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			54	
+mined.obl.NOUN.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			22	
+mined.mark.PART.NOUN.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			3	
+mined.obj.NOUN.VERB.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.nmod.PROPN.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.case.ADP.NOUN.Art.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.acl.VERB.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.nsubj.PRON.VERB.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.mark.PART.VERB.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			2	
+mined.det.DET.NOUN.Dem.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			5	
+mined.nmod.PROPN.PROPN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.obl.ADP.VERB.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			18	
+mined.nmod.DET.NOUN.Poss.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.xcomp.ADJ.VERB.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.mark.SCONJ.VERB.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			24	
+mined.case.ADP.PROPN.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.det.DET.PROPN.Art.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.mark.PART.VERB.Rel.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.cop.AUX.NOUN.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.mark.PART.ADJ.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.xcomp.NOUN.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			11	
+mined.case.ADP.NOUN.Poss.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.nummod.NUM.NOUN.before	soft	mined	mined	mined	mined	high	0	1	fixed (mined)	v1	6:1	6_numbers/Ordinal numbers:1	12	
+mined.obl.ADP.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			10	
+mined.acl.VERB.NOUN.Rel.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.cop.AUX.ADJ.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.nsubj.PROPN.VERB.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.mark.SCONJ.NOUN.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			4	
+mined.case.ADP.NUM.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.csubj.NOUN.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.advmod.PART.VERB.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			4	
+mined.det.DET.NOUN.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.case.ADP.PROPN.Art.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.xcomp.ADP.VERB.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.case.ADP.NOUN.Prs.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.obj.PRON.VERB.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.csubj.VERB.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.obl.ADP.ADJ.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			2	
+mined.csubj.NOUN.ADJ.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.nmod.NOUN.PROPN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			2	
+mined.compound.NOUN.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.nsubj.NOUN.PRON.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.amod.ADJ.PROPN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.case.ADP.PRON.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.obl.PROPN.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.xcomp.ADJ.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.acl.NOUN.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.nmod.ADP.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			3	
+mined.ccomp.VERB.NOUN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.det.PRON.PRON.Dem.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.csubj.VERB.ADJ.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.cop.AUX.PRON.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.det.PRON.NOUN.Dem.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			2	
+mined.mark.SCONJ.PRON.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.xcomp.NOUN.PRON.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.amod.NUM.NOUN.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.nmod.NOUN.NUM.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.nmod.PRON.ADP.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.acl.VERB.PRON.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.det.PRON.ADP.Dem.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.obl.PROPN.ADJ.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			1	
+mined.obj.PROPN.VERB.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.mark.SCONJ.ADJ.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.nmod.NUM.PROPN.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.cop.AUX.NOUN.Rel.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			6	
+mined.csubj.VERB.NOUN.Rel.after	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+mined.cop.AUX.PROPN.before	soft	mined	mined	mined	mined	high	0	0	fixed (mined)	v1			0	
+order.vso.subject_before_object	hard	order	8_clause_structure_word_order	word_order	word_order	low	0	0	low (id+message only)	v1			1	
+relative.particle_missing	soft	relative	8_clause_structure_word_order	relative_clauses	relative_clauses	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Subordinate clauses/Coordinate clauses:1	12	
+order.noun_before_verb	soft	order	8_clause_structure_word_order	word_order	word_order	low	0	0	low (id+message only)	v1			24	
+parse.double_subject	soft	parse	core	parse	parse	high	0	2	fixed (cross-cutting)	v1	7:2	7_copula_bí/Copula uses/Clefting/focus:2	3	
+order.adjective_before_noun_unattached	soft	order	2_nouns_cases	prenominal_adjectives	prenominal_adjectives	low	0	1	low (against dev evidence)	v1	3:1	3_adjectives_comparison/Adjective predicates with copula:1	10	adjective-before-noun order; its one hit also fires on the good sentence
+order.adjective_before_noun_lexicon	hard	order	2_nouns_cases	prenominal_adjectives	prenominal_adjectives	low	0	0	low (id+message only)	v1			0	
+case.genitive_form_as_subject_or_object	soft	case	2_nouns_cases	genitive_misplaced	genitive_misplaced	medium	1	1	medium	v1	2:1	2_nouns_cases/Case System/(was Nominative):1	6	
+parse.sole_verb_loose	soft	parse	core	parse	parse	high	0	2	fixed (cross-cutting)	v1	7:1 8:1	7_copula_bí/Copula uses/Omission of copula:1; 8_clause_structure_word_order/Basic VSO order:1	18	
+parse.copula_before_verb	soft	parse	core	parse	parse	high	0	0	fixed (cross-cutting)	v1			6	
+order.verb_final	soft	order	8_clause_structure_word_order	word_order	word_order	low	0	0	low (id+message only)	v1			0	
+parse.verb_attached_oddly	soft	parse	core	parse	parse	high	0	2	fixed (cross-cutting)	v1	1:1 8:1	1_verbal_morphology/Tenses & moods/Subjunctive:1; 8_clause_structure_word_order/Verbal nouns/As nouns:1	8	
+mutation.rule_table	hard	mutation	core	mutation	mutation	high	0	156	fixed (cross-cutting)	v1	1:75 8:29 4:22 10:9 9:8 5:4 7:4 2:2 11:2 6:1	1_verbal_morphology/Tenses & moods/Conditional:20; 1_verbal_morphology/Tenses & moods/Past:19; 1_verbal_morphology/Tenses & moods/Future:13	44	one table spanning all phenomena -> core/mutation + data/mutation_rules.tsv
+mutation.rule_table_soft	soft	mutation	core	mutation	mutation	high	0	37	fixed (cross-cutting)	v1	6:13 1:12 3:4 4:3 8:3 9:1 2:1	1_verbal_morphology/Tenses & moods/Imperative:6; 6_numbers/Personal numerals:5; 3_adjectives_comparison/Equative structures:4	87	as mutation.rule_table
+verb.form_invalid	hard	verb	1_verbal_morphology	verb_forms	verb_forms	high	66	66	high	v1	1:66	1_verbal_morphology/Tenses & moods/Future:20; 1_verbal_morphology/Tenses & moods/Present habitual:18; 1_verbal_morphology/Tenses & moods/Past Habitual:14	31	
+verb.particle	hard	verb	1_verbal_morphology	particles_dependent_forms	particles_dependent_forms	low	18	42	low (against dev evidence)	v1	1:18 8:14 9:6 7:2 10:2	1_verbal_morphology/Tenses & moods/Past:9; 9_questions_negations/Yes/No questions:5; 8_clause_structure_word_order/Subordinate clauses/Causal clauses:5	0	particle + verb-form agreement fires wherever a particle occurs (1:18, 8:14 subordinate, 9:6 questions); the mechanism is verb morphology. Alternative: split by particle context
+verb.d_prefix	hard	verb	1_verbal_morphology	d_prefix	d_prefix	high	10	11	high	v1	1:10 8:1	1_verbal_morphology/Tenses & moods/Conditional:4; 1_verbal_morphology/Tenses & moods/Past Habitual:4; 1_verbal_morphology/Tenses & moods/Past:2	2	
+verb.pronoun	hard	verb	1_verbal_morphology	subject_suffixes	subject_suffixes	high	7	7	high	v1	1:7	1_verbal_morphology/Verb agreement suffixes:7	0	
+verb.imperative_mutation	hard	verb	1_verbal_morphology	verb_mutation	verb_mutation	high	3	3	high	v1	1:3	1_verbal_morphology/Tenses & moods/Imperative:3	0	
+verb.optative	hard	verb	1_verbal_morphology	tense_mood_choice	verb_forms	high	3	4	high	v1	1:3 9:1	1_verbal_morphology/Tenses & moods/Subjunctive:3; 9_questions_negations/Yes/No questions:1	0	
+verb.analytic_me	hard	verb	1_verbal_morphology	subject_suffixes	subject_suffixes	medium	2	2	medium	v1	1:2	1_verbal_morphology/Verb agreement suffixes:2	0	
+verb.harmony	soft	verb	1_verbal_morphology	verb_forms	verb_forms	high	5	5	high	v1	1:5	1_verbal_morphology/Tenses & moods/Conditional:2; 1_verbal_morphology/Tenses & moods/Past Habitual:2; 1_verbal_morphology/Tenses & moods/Past:1	27	
+verb.say_ni	hard	verb	10_discourse_sentence_types	reported_speech	reported_speech	low	0	1	low (against dev evidence)	v1	1:1	1_verbal_morphology/Negation & polarity/Negative polarity items (ach amháin, etc.):1	0	complementizer after a verb of saying = reported speech (10); benchmark pair labelled 1/NPI
+polarity.npi	soft	polarity	1_verbal_morphology	negation_polarity	particles_dependent_forms	high	3	4	high	v1	1:3 8:1	1_verbal_morphology/Negation & polarity/Negative polarity items (ach amháin, etc.):3; 8_clause_structure_word_order/Subordinate clauses/Coordinate clauses:1	22	
+verb.particle_dep_soft	soft	verb	1_verbal_morphology	particles_dependent_forms	particles_dependent_forms	medium	2	2	medium	v1	1:2	1_verbal_morphology/Tenses & moods/Past:2	4	
+verb.bare_stem_np	soft	verb	1_verbal_morphology	verb_mutation	verb_mutation	medium	1	2	medium	v1	1:1 11:1	1_verbal_morphology/Tenses & moods/Past:1; 11_adverbs_modifiers/Time/place adverbs:1	9	
+verb.eclipsis_no_trigger	hard	verb	1_verbal_morphology	verb_mutation	verb_mutation	low	4	12	low (against dev evidence)	v1	8:6 1:4 9:2	8_clause_structure_word_order/Subordinate clauses/Causal clauses:3; 1_verbal_morphology/Tenses & moods/Past:2; 8_clause_structure_word_order/Subordinate clauses/Temporal clauses:2	2	verb eclipsis without a trigger; hits in 8 are subordinate clauses with a mis-eclipsed verb. Alternative: 8/complementizers_go_gur
+verb.no_subject	soft	verb	4_pronouns	subject_presence	subject_presence	low	0	2	low (against dev evidence)	v1	1:2	1_verbal_morphology/Tenses & moods/Imperative:2	1	missing-subject check; dev hits are imperative pairs
+verb.d_after_particle	hard	verb	1_verbal_morphology	d_prefix	d_prefix	medium	3	5	medium	v1	1:3 8:1 10:1	1_verbal_morphology/Tenses & moods/Conditional:2; 1_verbal_morphology/Tenses & moods/Past:1; 8_clause_structure_word_order/Relative clauses/Direct vs. indirect:1	0	
+noun.article_an	hard	noun	5_articles_determiners	definite_article	definite_article	high	4	5	high	v1	5:4 2:1	5_articles_determiners/Definite article:2; 5_articles_determiners/Determiners:2; 2_nouns_cases/Case System/Genitive uatha:1	2	
+noun.article_na	soft	noun	5_articles_determiners	definite_article	definite_article	medium	1	2	medium	v1	2:1 5:1	2_nouns_cases/Case System/Genitive uatha:1; 5_articles_determiners/Definite article:1	11	
+noun.neart_genitive	hard	noun	2_nouns_cases	genitive_required	genitive_required	low	0	1	low (against dev evidence)	v1	1:1	1_verbal_morphology/Negation & polarity/Negative polarity items (ach amháin, etc.):1	0	genitive after neart; one hit in a pair labelled 1/NPI
+noun.pred_number	hard	noun	2_nouns_cases	nominative_number	nominative_number	high	3	3	high	v1	2:3	2_nouns_cases/Case System/(was Nominative):2; 2_nouns_cases/Case System/Common case:1	1	
+noun.adj_gender	soft	noun	2_nouns_cases	adjective_agreement_singular	adjective_agreement_singular	high	5	6	high	v1	2:5 11:1	2_nouns_cases/Noun + adjective agreement/Uatha ainmneach:5; 11_adverbs_modifiers/Manner adverbs:1	41	
+noun.adj_number	soft	noun	2_nouns_cases	adjective_agreement_plural	adjective_agreement_plural	medium	4	7	medium	v1	2:4 5:2 8:1	2_nouns_cases/Noun + adjective agreement/Iolra ainmneach:3; 5_articles_determiners/Definite article:2; 2_nouns_cases/Case System/Genitive iolra:1	12	
+noun.vocative_lenition	hard	noun	2_nouns_cases	vocative_and_dative	vocative_and_dative	high	4	4	high	v1	2:4	2_nouns_cases/Case System/Vocative:4	0	
+noun.article_possessed	soft	noun	5_articles_determiners	definite_article	definite_article	low	0	0	low (id+message only)	v1			1	
+noun.quantity_genitive	soft	noun	2_nouns_cases	genitive_required	genitive_required	low	0	1	low (against dev evidence)	v1	1:1	1_verbal_morphology/Negation & polarity/Negative polarity items (ach amháin, etc.):1	9	genitive after a quantity noun; one hit in a pair labelled 1/NPI
+noun.possessor_genitive	soft	noun	2_nouns_cases	genitive_required	genitive_required	low	0	1	low (against dev evidence)	v1	8:1	8_clause_structure_word_order/Relative clauses/Negative relatives:1	12	possessor genitive; one incidental hit in 8
+noun.prep_genitive	soft	noun	2_nouns_cases	genitive_required	genitive_required	low	0	0	low (id+message only)	v1			16	
+noun.vn_genitive	hard	noun	2_nouns_cases	genitive_required	genitive_required	medium	1	1	medium	v1	2:1	2_nouns_cases/Noun + adjective agreement/Iolra ginideach:1	34	
+noun.pronoun_gender	soft	noun	2_nouns_cases	gender_pronoun_agreement	gender_pronoun_agreement	high	8	8	high	v1	2:8	2_nouns_cases/Gender:8	7	
+noun.adj_plural_lenition	soft	noun	2_nouns_cases	adjective_agreement_plural	adjective_agreement_plural	high	5	5	high	v1	2:5	2_nouns_cases/Noun + adjective agreement/Iolra ainmneach:4; 2_nouns_cases/Noun + adjective agreement/Uahtha ginideach:1	3	
+noun.adj_genitive	soft	noun	2_nouns_cases	adjective_agreement_singular	adjective_agreement_singular	high	4	4	high	v1	2:4	2_nouns_cases/Noun + adjective agreement/Uahtha ginideach:4	2	
+noun.na_genitive_plural	soft	noun	2_nouns_cases	genitive_plural	genitive_plural	high	7	7	high	v1	2:7	2_nouns_cases/Noun + adjective agreement/Iolra ginideach:4; 2_nouns_cases/Case System/Genitive iolra:3	4	
+noun.na_masculine_plural	soft	noun	2_nouns_cases	genitive_plural	genitive_plural	high	3	3	high	v1	2:3	2_nouns_cases/Case System/Genitive iolra:2; 2_nouns_cases/Case System/Genitive uatha:1	16	
+noun.amhain_singular	soft	noun	2_nouns_cases	nominative_number	nominative_number	medium	2	2	medium	v1	2:2	2_nouns_cases/Case System/(was Nominative):2	6	
+noun.ag_name	soft	noun	4_pronouns	prepositions	prepositions	low	0	2	low (against dev evidence)	v1	2:2	2_nouns_cases/Case System/Dative:2	2	kept with the other preposition+name rules in 4/prepositions; evidence 2/Dative
+noun.demonstrative_article	hard	noun	2_nouns_cases	abstract_nouns	nominative_number	medium	1	1	medium	v1	2:1	2_nouns_cases/Abstract nouns:1	4	article with seo/sin: 2/Abstract nouns (evidence) vs 5/determiners
+noun.hprefix	soft	noun	core	mutation	mutation	high	0	1	fixed (cross-cutting)	v1	2:1	2_nouns_cases/Noun + adjective agreement/Prenominal adjectives:1	2	as adverb.stray_h
+noun.prefix_lenition	hard	noun	2_nouns_cases	prenominal_adjectives	prenominal_adjectives	high	6	6	high	v1	2:6	2_nouns_cases/Noun + adjective agreement/Prenominal adjectives:6	1	
+noun.fixed_forms	hard	noun	2_nouns_cases	vocative_and_dative	vocative_and_dative	high	5	6	high	v1	2:5 4:1	2_nouns_cases/Case System/Dative:5; 4_pronouns/Simple pronouns - is this rly simple prepositions:1	0	
+noun.dental_after_an	hard	noun	5_articles_determiners	article_mutation	article_mutation	low	0	1	low (against dev evidence)	v1	2:1	2_nouns_cases/Case System/Genitive uatha:1	0	article-triggered mutation: 5 vs 2 (dev pairs are genitive-singular items)
+noun.tprefix_genitive	hard	noun	5_articles_determiners	article_mutation	article_mutation	low	0	2	low (against dev evidence)	v1	2:2	2_nouns_cases/Case System/Genitive uatha:1; 2_nouns_cases/Noun + adjective agreement/Uahtha ginideach:1	2	as noun.dental_after_an
+noun.na_tprefix	hard	noun	2_nouns_cases	genitive_plural	genitive_plural	medium	1	1	medium	v1	2:1	2_nouns_cases/Noun + adjective agreement/Iolra ginideach:1	0	
+noun.weak_plural_eclipsis	soft	noun	2_nouns_cases	adjective_agreement_plural	adjective_agreement_plural	low	0	0	low (id+message only)	v1			0	
+noun.pronoun_number	hard	noun	2_nouns_cases	nominative_number	nominative_number	high	5	5	high	v1	2:5	2_nouns_cases/Case System/(was Nominative):5	0	
+noun.plural_mutation	soft	noun	2_nouns_cases	adjective_agreement_plural	adjective_agreement_plural	high	3	3	high	v1	2:3	2_nouns_cases/Noun + adjective agreement/Iolra ainmneach:2; 2_nouns_cases/Noun + adjective agreement/Iolra ginideach:1	6	
+noun.invented_adj	hard	noun	2_nouns_cases	adjective_agreement_plural	adjective_agreement_plural	medium	1	1	medium	v1	2:1	2_nouns_cases/Noun + adjective agreement/Iolra ainmneach:1	0	
+noun.adj_eclipsis	soft	noun	2_nouns_cases	adjective_agreement_singular	adjective_agreement_singular	medium	1	2	medium	v1	2:1 1:1	2_nouns_cases/Noun + adjective agreement/Uatha ainmneach:1; 1_verbal_morphology/Negation & polarity/Negative polarity items (ach amháin, etc.):1	1	
+noun.tprefix_stray	soft	noun	5_articles_determiners	article_mutation	article_mutation	low	0	1	low (against dev evidence)	v1	2:1	2_nouns_cases/Noun + adjective agreement/Uahtha ginideach:1	2	as noun.dental_after_an
+noun.abstract_article	hard	noun	2_nouns_cases	abstract_nouns	nominative_number	medium	2	2	medium	v1	2:2	2_nouns_cases/Abstract nouns:2	0	
+copula.definite_pronoun	soft	copula	7_copula_bí	is_vs_ta	is_vs_ta	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/bí” for states/possession/locations:1	1	
+copula.relative_bi	hard	copula	7_copula_bí	copula_forms	copula_forms	medium	2	2	medium	v1	7:2	7_copula_bí/Copula uses/Clefting/focus:1; 7_copula_bí/Copula uses/Relative forms of copula:1	0	
+copula.ba_relative	hard	copula	7_copula_bí	copula_forms	copula_forms	medium	2	2	medium	v1	7:2	7_copula_bí/Copula uses/Relative forms of copula:2	0	
+copula.nar_narbh	hard	copula	7_copula_bí	copula_forms	copula_forms	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/Relative forms of copula:1	0	
+copula.habitual_now	soft	copula	7_copula_bí	is_vs_ta	is_vs_ta	high	3	3	high	v1	7:3	7_copula_bí/Copula uses/Contrast between “is” and “tá”:3	3	
+copula.present_habitual	hard	copula	7_copula_bí	is_vs_ta	is_vs_ta	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/Contrast between “is” and “tá”:1	0	
+copula.is_ata	hard	copula	7_copula_bí	clefts_and_omission	clefts_and_omission	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/Clefting/focus:1	0	
+copula.cleft_pronoun	hard	copula	7_copula_bí	clefts_and_omission	clefts_and_omission	medium	2	2	medium	v1	7:2	7_copula_bí/Copula uses/Omission of copula:2	0	
+copula.leis_name	hard	copula	7_copula_bí	clefts_and_omission	clefts_and_omission	medium	2	2	medium	v1	7:2	7_copula_bí/Copula uses/Omission of copula:2	0	leis vs le before a name: 7 (evidence, cleft context) vs 4 prepositions
+copula.bi_cleft	hard	copula	7_copula_bí	clefts_and_omission	clefts_and_omission	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/Clefting/focus:1	0	
+pron.pronoun_s_form	hard	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	0	low (id+message only)	v1			0	
+pron.pronoun_subject_form	soft	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	0	low (id+message only)	v1			2	
+pron.thu_subject	hard	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	1	low (against dev evidence)	v1	1:1	1_verbal_morphology/Tenses & moods/Present habitual:1	0	tú vs thú as subject; one hit in a verb pair
+pron.coordinated_pronoun	hard	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	0	low (id+message only)	v1			0	
+pron.cleft_pronoun_copula	soft	pron	10_discourse_sentence_types	clefts_focus	clefts_focus	low	0	0	low (id+message only)	v1			0	
+pron.prep_bare_pronoun	hard	pron	4_pronouns	prepositions	prepositions	low	0	0	low (id+message only)	v1			2	
+pron.possessive_elision	hard	pron	4_pronouns	possessives	possessives	medium	2	2	medium	v1	4:2	4_pronouns/Possessive adjectives/With nouns:1; 4_pronouns/Progressive functions/is this reflexive?:1	0	
+pron.ag_possessive_vn	soft	pron	4_pronouns	progressive_possessive	progressive_possessive	low	0	0	low (id+message only)	v1			0	
+question.ca_a	soft	question	9_questions_negations	wh_and_indirect_questions	wh_and_indirect_questions	low	0	0	low (id+message only)	v1			0	
+question.wh_needs_a	soft	question	9_questions_negations	wh_and_indirect_questions	wh_and_indirect_questions	low	0	0	low (id+message only)	v1			0	
+number.numeral_noun_number	soft	number	6_numbers	numerals	numerals	low	0	0	low (id+message only)	v1			3	
+number.numeral_adjective	soft	number	6_numbers	numerals	numerals	low	0	0	low (id+message only)	v1			2	
+number.ordinal_h	hard	number	6_numbers	ordinals	ordinals	high	3	3	high	v1	6:3	6_numbers/Ordinal numbers:3	0	
+number.an_ordinal_t	soft	number	6_numbers	ordinals	ordinals	low	0	0	low (id+message only)	v1			0	
+number.an_chead	soft	number	6_numbers	ordinals	ordinals	low	0	0	low (id+message only)	v1			0	
+number.ceathair_noun	soft	number	6_numbers	numerals	numerals	low	0	0	low (id+message only)	v1			0	
+compare.nios_positive	soft	compare	3_adjectives_comparison	comparison	comparison	high	5	5	high	v1	3:5	3_adjectives_comparison/Irregular comparatives:3; 3_adjectives_comparison/Comparative and superlative degrees:2	1	
+compare.chomh_le	soft	compare	3_adjectives_comparison	comparison	comparison	low	0	0	low (id+message only)	v1			0	
+determiner.an_plural	hard	determiner	5_articles_determiners	definite_article	definite_article	high	4	4	high	v1	5:4	5_articles_determiners/Definite article:2; 5_articles_determiners/Determiners:2	2	
+determiner.na_singular	soft	determiner	5_articles_determiners	definite_article	definite_article	medium	2	2	medium	v1	5:2	5_articles_determiners/Definite article:2	3	
+determiner.gach_noun	soft	determiner	5_articles_determiners	determiners	definite_article	medium	1	1	medium	v1	5:1	5_articles_determiners/Determiners:1	1	
+discourse.say_needs_go	hard	discourse	10_discourse_sentence_types	reported_speech	reported_speech	low	0	1	low (against dev evidence)	v1	8:1	8_clause_structure_word_order/Subordinate clauses/Complement clauses:1	0	say-verb complement: 10 reported speech vs 8 complement clauses (benchmark has both)
+discourse.cleft_needs_a	soft	discourse	10_discourse_sentence_types	clefts_focus	clefts_focus	low	0	0	low (id+message only)	v1			0	
+discourse.go_is_gur	soft	discourse	10_discourse_sentence_types	clefts_focus	clefts_focus	low	0	0	low (id+message only)	v1			0	
+adverb.place_before_time	soft	adverb	11_adverbs_modifiers	adverb_position	adverb_position	low	0	0	low (id+message only)	v1			2	
+adverb.position_after_motion	hard	adverb	11_adverbs_modifiers	directional	directional	high	3	3	high	v1	11:3	11_adverbs_modifiers/Directional adverbs:3	0	
+adverb.is_minic_go	soft	adverb	11_adverbs_modifiers	adverb_position	adverb_position	low	0	0	low (id+message only)	v1			0	
+pron.bi_needs_subject	hard	pron	4_pronouns	subject_presence	subject_presence	high	3	3	high	v1	4:3	4_pronouns/Personal pronouns:3	0	
+pron.cleft_needs_subject	hard	pron	4_pronouns	subject_presence	subject_presence	medium	1	1	medium	v1	4:1	4_pronouns/Personal pronouns:1	0	
+pron.pronoun_object_first	hard	pron	4_pronouns	pronoun_position	pronoun_position	medium	1	1	medium	v1	4:1	4_pronouns/Pronoun objects:1	0	
+pron.pp_inside_np	hard	pron	4_pronouns	pronoun_position	pronoun_position	medium	1	1	medium	v1	4:1	4_pronouns/Pronoun objects:1	0	
+pron.pp_before_object	hard	pron	4_pronouns	pronoun_position	pronoun_position	medium	2	2	medium	v1	4:2	4_pronouns/Pronoun objects:2	0	
+pron.relative_copula_tense	hard	pron	4_pronouns	relative_pronouns	pronoun_forms	medium	2	2	medium	v1	4:2	4_pronouns/Relative pronouns:2	6	one-rule feature; could join 7/copula_forms
+adverb.stray_h	soft	adverb	core	mutation	mutation	high	0	8	fixed (cross-cutting)	v1	4:4 11:2 2:1 5:1	4_pronouns/Simple pronouns - is this rly simple prepositions:3; 2_nouns_cases/Noun + adjective agreement/Prenominal adjectives:1; 5_articles_determiners/Definite article:1	4	h-prefix with no trigger is cross-cutting: core/mutation (evidence spread 2,4,5,11)
+adverb.stray_lenition	soft	adverb	11_adverbs_modifiers	degree_and_evaluative	degree_and_evaluative	low	1	4	low (against dev evidence)	v1	1:1 4:1 7:1 11:1	1_verbal_morphology/Tenses & moods/Present habitual:1; 4_pronouns/Personal pronouns:1; 7_copula_bí/Copula uses/Equational (Is múinteoir mé):1	2	dev hits spread over 4 phenomena; rule is about degree adverbs + adjective
+adverb.adverb_needs_go	hard	adverb	11_adverbs_modifiers	go_adverbs	go_adverbs	high	4	4	high	v1	11:4	11_adverbs_modifiers/Non-manner adverbs with go:4	0	
+adverb.manner_needs_go	hard	adverb	11_adverbs_modifiers	go_adverbs	go_adverbs	high	3	3	high	v1	11:3	11_adverbs_modifiers/Manner adverbs:3	1	
+determiner.an_plural_adjective	hard	determiner	5_articles_determiners	definite_article	definite_article	medium	2	3	medium	v1	5:2 8:1	5_articles_determiners/Definite article:2; 8_clause_structure_word_order/Verbal nouns/As adjectives:1	0	
+determiner.eigin_singular	hard	determiner	5_articles_determiners	determiners	definite_article	medium	2	2	medium	v1	5:2	5_articles_determiners/Determiners:2	0	
+compare.riamh_superlative	hard	compare	3_adjectives_comparison	comparison	comparison	medium	1	1	medium	v1	3:1	3_adjectives_comparison/Comparative and superlative degrees:1	0	
+adverb.go_iontach_adjective	hard	adverb	11_adverbs_modifiers	degree_and_evaluative	degree_and_evaluative	medium	1	1	medium	v1	11:1	11_adverbs_modifiers/Evaluative adjectives used adverbially:1	0	
+orthography.triple_letter	hard	orthography	core	orthography	orthography	high	0	1	fixed (cross-cutting)	v1	11:1	11_adverbs_modifiers/Evaluative adjectives used adverbially:1	0	
+adverb.graded_after_degree	soft	adverb	11_adverbs_modifiers	degree_and_evaluative	degree_and_evaluative	medium	1	1	medium	v1	11:1	11_adverbs_modifiers/Evaluative adjectives used adverbially:1	1	
+pron.subject_after_adverb	hard	pron	4_pronouns	pronoun_position	pronoun_position	medium	1	2	medium	v1	4:1 11:1	4_pronouns/Might need a fill in the blank for this bit:1; 11_adverbs_modifiers/Manner adverbs:1	0	
+adverb.sentential_medial	soft	adverb	11_adverbs_modifiers	adverb_position	adverb_position	medium	2	2	medium	v1	11:2	11_adverbs_modifiers/Sentential adverbs:2	1	
+pron.possessive_h_feminine	soft	pron	4_pronouns	possessives	possessives	medium	2	2	medium	v1	4:2	4_pronouns/Possessive adjectives/With nouns:2	1	
+adverb.an_lenited_adjective	soft	adverb	11_adverbs_modifiers	degree_and_evaluative	degree_and_evaluative	low	0	0	low (id+message only)	v1			0	
+lexicon.unknown_verb	soft	lexicon	core	lexicon	lexicon	high	0	74	fixed (cross-cutting)	v1	1:73 6:1	1_verbal_morphology/Tenses & moods/Present habitual:19; 1_verbal_morphology/Tenses & moods/Future:19; 1_verbal_morphology/Tenses & moods/Past Habitual:16	20	
+lexicon.unknown_word	soft	lexicon	core	lexicon	lexicon	high	0	0	fixed (cross-cutting)	v1			0	
+pron.bi_name_predicate	soft	pron	7_copula_bí	is_vs_ta	is_vs_ta	low	0	0	low (id+message only)	v1			0	
+verb.faigh_eclipsis	hard	verb	1_verbal_morphology	verb_mutation	verb_mutation	low	0	0	low (id+message only)	v1			0	
+verb.perfect_verbal_noun	hard	verb	8_clause_structure_word_order	progressive_aspect	progressive_aspect	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Subordinate clauses/Concessive clauses:1	0	
+verb.lenited_nonpast	hard	verb	1_verbal_morphology	verb_mutation	verb_mutation	high	4	5	high	v1	1:4 7:1	1_verbal_morphology/Tenses & moods/Imperative:3; 1_verbal_morphology/Tenses & moods/Present habitual:1; 7_copula_bí/Copula uses/Omission of copula:1	2	
+verb.d_misuse	hard	verb	1_verbal_morphology	d_prefix	d_prefix	medium	1	1	medium	v1	1:1	1_verbal_morphology/Tenses & moods/Past:1	0	
+pron.bi_adjective_no_subject	hard	pron	4_pronouns	subject_presence	subject_presence	low	0	0	low (id+message only)	v1			0	
+verb.dependent_alone	hard	verb	1_verbal_morphology	particles_dependent_forms	particles_dependent_forms	low	0	1	low (against dev evidence)	v1	8:1	8_clause_structure_word_order/Subordinate clauses/Concessive clauses:1	3	dependent form without a particle; one hit in 8
+lexicon.no_valid_ending	hard	lexicon	core	lexicon	lexicon	high	0	4	fixed (cross-cutting)	v1	1:3 6:1	1_verbal_morphology/Tenses & moods/Imperative:1; 1_verbal_morphology/Tenses & moods/Present habitual:1; 1_verbal_morphology/Tenses & moods/Past:1	14	
+verb.ta_after_dependent	hard	verb	1_verbal_morphology	particles_dependent_forms	particles_dependent_forms	low	0	0	low (id+message only)	v1			0	
+clause.bi_subject_verb	hard	clause	8_clause_structure_word_order	progressive_aspect	progressive_aspect	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Verbal nouns/Aspects (progressive, infinitive-like):1	1	
+clause.ag_finite	hard	clause	8_clause_structure_word_order	progressive_aspect	progressive_aspect	low	0	0	low (id+message only)	v1			0	
+clause.ag_misuse	hard	clause	8_clause_structure_word_order	progressive_aspect	progressive_aspect	low	0	0	low (id+message only)	v1			0	
+clause.say_np_verb	hard	clause	10_discourse_sentence_types	reported_speech	reported_speech	low	0	1	low (against dev evidence)	v1	1:1	1_verbal_morphology/Negation & polarity/Negative polarity items (ach amháin, etc.):1	0	say-verb complement: 10 vs 8
+clause.go_regular_past	hard	clause	8_clause_structure_word_order	complementizers_go_gur	complementizers_go_gur	low	1	4	low (against dev evidence)	v1	1:2 8:1 10:1	1_verbal_morphology/Tenses & moods/Subjunctive:2; 8_clause_structure_word_order/Subordinate clauses/Complement clauses:1; 10_discourse_sentence_types/Embedded clefts:1	0	go/gur choice: 8 complementizers vs 1 particles (dev evidence leans 1)
+clause.nuair_needs_a	hard	clause	8_clause_structure_word_order	adverbial_clauses	adverbial_clauses	low	0	0	low (id+message only)	v1			1	
+clause.da_future	hard	clause	8_clause_structure_word_order	adverbial_clauses	adverbial_clauses	low	0	0	low (id+message only)	v1			0	
+clause.nominal_before_verb	hard	clause	8_clause_structure_word_order	word_order	word_order	medium	1	2	medium	v1	7:1 8:1	7_copula_bí/Copula uses/Omission of copula:1; 8_clause_structure_word_order/Basic VSO order:1	0	
+clause.particle_np_verb	hard	clause	8_clause_structure_word_order	word_order	word_order	low	0	0	low (id+message only)	v1			0	
+clause.indirect_relative_resumptive	hard	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	low	0	0	low (id+message only)	v1			2	
+clause.direct_relative_resumptive	hard	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Relative clauses/Direct vs. indirect:1	1	
+clause.an_name_verb	hard	clause	8_clause_structure_word_order	word_order	word_order	low	0	0	low (id+message only)	v1			0	
+clause.agus_ag_no_subject	hard	clause	8_clause_structure_word_order	coordination	coordination	low	0	0	low (id+message only)	v1			0	
+clause.object_after_pp	hard	clause	8_clause_structure_word_order	word_order	word_order	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Relative clauses/Word order inside relatives:1	0	
+clause.agus_orphan_subordinate	hard	clause	8_clause_structure_word_order	adverbial_clauses	adverbial_clauses	medium	2	2	medium	v1	8:2	8_clause_structure_word_order/Subordinate clauses/Concessive clauses:2	3	
+clause.indirect_relative_possessive	hard	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Relative clauses/Direct vs. indirect:1	0	
+clause.ag_invented_vn	hard	clause	8_clause_structure_word_order	progressive_aspect	progressive_aspect	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Progressive constructions:1	2	
+verb.d_before_consonant	hard	verb	1_verbal_morphology	d_prefix	d_prefix	medium	1	1	medium	v1	1:1	1_verbal_morphology/Tenses & moods/Past:1	1	
+adverb.stray_h_verb	hard	adverb	1_verbal_morphology	verb_mutation	verb_mutation	low	0	0	low (id+message only)	v1			0	
+clause.inf_a_vn_mutation	hard	clause	8_clause_structure_word_order	verbal_nouns	verbal_nouns	low	0	0	low (id+message only)	v1			1	
+clause.gur_bi_form	hard	clause	8_clause_structure_word_order	complementizers_go_gur	complementizers_go_gur	medium	1	2	medium	v1	7:1 8:1	7_copula_bí/Copula uses/Clefting/focus:1; 8_clause_structure_word_order/Subordinate clauses/Complement clauses:1	0	go/gur choice: 8 vs 7
+clause.gan_finite	hard	clause	8_clause_structure_word_order	verbal_nouns	verbal_nouns	low	0	0	low (id+message only)	v1			0	
+clause.independent_bi_indirect	hard	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	low	0	0	low (id+message only)	v1			0	
+clause.pron3_before_verb	hard	clause	8_clause_structure_word_order	word_order	word_order	low	0	0	low (id+message only)	v1			0	
+clause.adjacent_subject_pronoun	hard	clause	8_clause_structure_word_order	word_order	word_order	low	0	0	low (id+message only)	v1			0	
+clause.agus_pronoun_finite	hard	clause	8_clause_structure_word_order	coordination	coordination	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Subordinate clauses/Coordinate clauses:1	0	
+clause.relative_a_missing	hard	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	low	0	0	low (id+message only)	v1			0	
+clause.tar_eis_finite	hard	clause	8_clause_structure_word_order	progressive_aspect	progressive_aspect	low	0	0	low (id+message only)	v1			0	
+clause.double_resumptive	hard	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	low	0	0	low (id+message only)	v1			0	
+clause.np_verb_after_conj	hard	clause	8_clause_structure_word_order	coordination	coordination	low	0	0	low (id+message only)	v1			0	
+clause.verb_after_article	hard	clause	8_clause_structure_word_order	verbal_nouns	verbal_nouns	high	5	5	high	v1	8:5	8_clause_structure_word_order/Verbal nouns/As nouns:3; 8_clause_structure_word_order/Verbal nouns/For purpose clauses:2	0	
+clause.va_masc_lenited	hard	clause	8_clause_structure_word_order	verbal_adjectives	verbal_adjectives	medium	2	2	medium	v1	8:2	8_clause_structure_word_order/Verbal nouns/As adjectives:2	0	
+clause.ag_present_form	hard	clause	8_clause_structure_word_order	progressive_aspect	progressive_aspect	low	0	0	low (id+message only)	v1			0	
+clause.go_lenited_vn	hard	clause	8_clause_structure_word_order	verbal_nouns	verbal_nouns	low	0	0	low (id+message only)	v1			0	
+noun.vn_genitive_proper	hard	noun	2_nouns_cases	genitive_required	genitive_required	low	0	0	low (id+message only)	v1			0	
+clause.invented_va	soft	clause	8_clause_structure_word_order	verbal_adjectives	verbal_adjectives	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Verbal nouns/Aspects (progressive, infinitive-like):1	2	
+clause.imper_stem_slot	hard	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Relative clauses/Word order inside relatives:1	0	
+clause.va_fem_unlenited	hard	clause	8_clause_structure_word_order	verbal_adjectives	verbal_adjectives	low	0	0	low (id+message only)	v1			0	
+clause.invented_va_attr	hard	clause	8_clause_structure_word_order	verbal_adjectives	verbal_adjectives	low	0	0	low (id+message only)	v1			1	
+clause.nar_dependent_irregular	hard	clause	1_verbal_morphology	particles_dependent_forms	particles_dependent_forms	medium	1	1	medium	v1	1:1	1_verbal_morphology/Tenses & moods/Subjunctive:1	0	
+clause.vn_obj_tprefix	hard	clause	8_clause_structure_word_order	verbal_nouns	verbal_nouns	low	0	0	low (id+message only)	v1			0	
+noun.copula_pron_gender	hard	noun	2_nouns_cases	gender_pronoun_agreement	gender_pronoun_agreement	high	4	4	high	v1	2:4	2_nouns_cases/Gender:4	0	
+noun.na_plgen_eclipsis	hard	noun	2_nouns_cases	genitive_plural	genitive_plural	high	6	6	high	v1	2:6	2_nouns_cases/Case System/Genitive iolra:3; 2_nouns_cases/Noun + adjective agreement/Iolra ginideach:3	0	
+noun.adj_ecl_after_uneclipsed	hard	noun	2_nouns_cases	adjective_agreement_singular	adjective_agreement_singular	medium	1	2	medium	v1	2:1 1:1	2_nouns_cases/Noun + adjective agreement/Uatha ainmneach:1; 1_verbal_morphology/Negation & polarity/Negative polarity items (ach amháin, etc.):1	0	
+noun.ag_name_lenited	hard	noun	4_pronouns	prepositions	prepositions	low	0	1	low (against dev evidence)	v1	2:1	2_nouns_cases/Case System/Dative:1	0	as noun.ag_name
+noun.adj_h_attr	hard	noun	2_nouns_cases	adjective_agreement_singular	adjective_agreement_singular	medium	1	1	medium	v1	2:1	2_nouns_cases/Noun + adjective agreement/Prenominal adjectives:1	0	
+noun.adj_fem_unlenited	hard	noun	2_nouns_cases	adjective_agreement_singular	adjective_agreement_singular	medium	1	2	medium	v1	2:1 11:1	2_nouns_cases/Noun + adjective agreement/Uatha ainmneach:1; 11_adverbs_modifiers/Manner adverbs:1	4	
+noun.copula_np_pron_gender	hard	noun	2_nouns_cases	gender_pronoun_agreement	gender_pronoun_agreement	medium	2	2	medium	v1	2:2	2_nouns_cases/Gender:2	0	
+noun.na_plnom_genitive	hard	noun	2_nouns_cases	genitive_plural	genitive_plural	medium	2	2	medium	v1	2:2	2_nouns_cases/Case System/Genitive iolra:2	5	
+noun.adj_plural_agree	hard	noun	2_nouns_cases	adjective_agreement_plural	adjective_agreement_plural	high	3	3	high	v1	2:3	2_nouns_cases/Noun + adjective agreement/Iolra ainmneach:2; 2_nouns_cases/Case System/Genitive iolra:1	4	
+noun.adj_weak_plural_mutated	hard	noun	2_nouns_cases	adjective_agreement_plural	adjective_agreement_plural	medium	1	1	medium	v1	2:1	2_nouns_cases/Noun + adjective agreement/Iolra ainmneach:1	0	
+noun.adj_slender_plural_unlenited	hard	noun	2_nouns_cases	adjective_agreement_plural	adjective_agreement_plural	medium	2	2	medium	v1	2:2	2_nouns_cases/Noun + adjective agreement/Iolra ainmneach:1; 2_nouns_cases/Noun + adjective agreement/Uahtha ginideach:1	1	
+noun.le_h_name	hard	noun	4_pronouns	prepositions	prepositions	medium	1	1	medium	v1	4:1	4_pronouns/Simple pronouns - is this rly simple prepositions:1	1	preposition + name mutation: benchmark files these under 4 (simple prepositions); siblings ag_name* evidence 2/Dative
+noun.i_name_eclipsis	hard	noun	4_pronouns	prepositions	prepositions	medium	1	1	medium	v1	4:1	4_pronouns/Simple pronouns - is this rly simple prepositions:1	1	
+noun.stray_h_name	hard	noun	4_pronouns	prepositions	prepositions	high	3	3	high	v1	4:3	4_pronouns/Simple pronouns - is this rly simple prepositions:3	0	
+question.tag_polarity	hard	question	9_questions_negations	answers_and_tags	wh_and_indirect_questions	high	5	5	high	v1	9:5	9_questions_negations/Tag questions:5	0	
+question.answer_form	hard	question	9_questions_negations	answers_and_tags	wh_and_indirect_questions	high	6	6	high	v1	9:6	9_questions_negations/Answers:6	0	
+discourse.nar_lenition	soft	discourse	7_copula_bí	copula_forms	copula_forms	low	0	2	low (against dev evidence)	v1	10:1 4:1	10_discourse_sentence_types/Cleft questions/answers:1; 4_pronouns/Relative pronouns:1	2	copula nár/níor lenition: 7 copula forms vs 10 clefts
+discourse.go_cleft_gur	hard	discourse	10_discourse_sentence_types	clefts_focus	clefts_focus	medium	1	1	medium	v1	10:1	10_discourse_sentence_types/Embedded clefts:1	0	
+compare.copula_order	soft	compare	3_adjectives_comparison	adjective_predicates	comparison	high	5	5	high	v1	3:5	3_adjectives_comparison/Adjective predicates with copula:5	1	one-rule feature (3/adjective_predicates)
+adverb.bi_motion_adverb	hard	adverb	11_adverbs_modifiers	directional	directional	high	5	5	high	v1	11:5	11_adverbs_modifiers/Directional adverbs:5	0	
+adverb.teacht_away	hard	adverb	11_adverbs_modifiers	directional	directional	medium	1	1	medium	v1	11:1	11_adverbs_modifiers/Directional adverbs:1	0	
+number.scor_plural	soft	number	6_numbers	numerals	numerals	medium	1	1	medium	v1	6:1	6_numbers/Personal numerals:1	2	
+adverb.is_beag_final	hard	adverb	11_adverbs_modifiers	adverb_position	adverb_position	medium	1	1	medium	v1	11:1	11_adverbs_modifiers/Sentential adverbs:1	0	
+pron.subject_after_time_adverb	hard	pron	4_pronouns	pronoun_position	pronoun_position	low	0	0	low (id+message only)	v1			0	
+noun.prep_name_lenition	hard	noun	4_pronouns	prepositions	prepositions	low	0	0	low (id+message only)	v1			1	
+noun.chuig_name_lenited	hard	noun	4_pronouns	prepositions	prepositions	low	0	0	low (id+message only)	v1			0	
+pron.pron_obj_as_subj	hard	pron	4_pronouns	pronoun_forms	pronoun_forms	medium	1	1	medium	v1	4:1	4_pronouns/Pronoun objects:1	0	
+pron.s_after_cop	hard	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	1	low (against dev evidence)	v1	7:1	7_copula_bí/Copula uses/bí” for states/possession/locations:1	0	sé vs é after the copula: 4 pronoun forms vs 7 copula
+pron.thu_after_cop	hard	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	1	low (against dev evidence)	v1	3:1	3_adjectives_comparison/Adjective predicates with copula:1	0	pronoun form after the copula: 4 vs 3/7
+pron.tu_object	soft	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	0	low (id+message only)	v1			7	
+pron.tu_tu	hard	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	0	low (id+message only)	v1			0	
+pron.s_emph_object	hard	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	0	low (id+message only)	v1			0	
+pron.do_before_vowel	hard	pron	4_pronouns	possessives	possessives	medium	1	1	medium	v1	4:1	4_pronouns/Possessive adjectives/With nouns:1	1	
+pron.do_before_vowel_name	soft	pron	4_pronouns	possessives	possessives	low	0	0	low (id+message only)	v1			3	
+determiner.uncontracted_prep_article	hard	determiner	5_articles_determiners	article_in_prepositions	article_in_prepositions	low	0	0	low (id+message only)	v1			1	
+determiner.uncontracted_prep_rel	hard	determiner	5_articles_determiners	article_in_prepositions	article_in_prepositions	low	0	0	low (id+message only)	v1			0	
+determiner.sa_before_vowel	hard	determiner	5_articles_determiners	article_in_prepositions	article_in_prepositions	low	0	0	low (id+message only)	v1			0	
+determiner.sa_plural	hard	determiner	5_articles_determiners	article_in_prepositions	article_in_prepositions	low	0	0	low (id+message only)	v1			2	
+pron.verb_needs_subject	hard	pron	4_pronouns	subject_presence	subject_presence	low	2	9	low (against dev evidence)	v1	1:7 4:2	1_verbal_morphology/Tenses & moods/Imperative:3; 1_verbal_morphology/Tenses & moods/Present habitual:2; 1_verbal_morphology/Tenses & moods/Conditional:1	2	fires on malformed-verb pairs (parser sees no subject); rule is about a missing subject pronoun
+pron.possessor_gender	soft	pron	4_pronouns	possessives	possessives	high	3	3	high	v1	4:3	4_pronouns/Possessive adjectives/With prepositions (reamhfhocal + aidiacht shealbhach):3	6	
+noun.bare_possessor_genitive	soft	noun	2_nouns_cases	genitive_required	genitive_required	low	0	2	low (against dev evidence)	v1	1:1 8:1	1_verbal_morphology/Negation & polarity/Negative polarity items (ach amháin, etc.):1; 8_clause_structure_word_order/Relative clauses/Word order inside relatives:1	25	possessor genitive; hits incidental (1, 8)
+verb.autonomous_with_subject	hard	verb	1_verbal_morphology	subject_suffixes	subject_suffixes	low	0	0	low (id+message only)	v1			1	
+pron.synthetic_plus_pronoun	hard	pron	1_verbal_morphology	subject_suffixes	subject_suffixes	high	7	7	high	v1	1:7	1_verbal_morphology/Verb agreement suffixes:7	0	
+verb.d_missing_relative	hard	verb	1_verbal_morphology	d_prefix	d_prefix	low	0	0	low (id+message only)	v1			0	
+determiner.na_before_vowel	hard	determiner	5_articles_determiners	article_mutation	article_mutation	low	1	4	low (against dev evidence)	v1	2:3 5:1	2_nouns_cases/Case System/Genitive iolra:2; 2_nouns_cases/Noun + adjective agreement/Uahtha ginideach:1; 5_articles_determiners/Definite article:1	1	article form: 5 vs 2 (dev pairs are genitive items)
+determiner.na_wrong_noun	soft	determiner	5_articles_determiners	definite_article	definite_article	medium	2	2	medium	v1	5:2	5_articles_determiners/Definite article:2	2	
+clause.ccomp_no_particle	soft	clause	8_clause_structure_word_order	complementizers_go_gur	complementizers_go_gur	low	0	1	low (against dev evidence)	v1	10:1	10_discourse_sentence_types/Embedded clefts:1	1	general complementiser rule (any verb), so 8 not 10 (review decision)
+noun.adjective_before_noun_any	hard	noun	2_nouns_cases	prenominal_adjectives	prenominal_adjectives	low	0	0	low (id+message only)	v1			18	
+pron.verb_obj_pronoun_no_subject	hard	pron	4_pronouns	subject_presence	subject_presence	medium	1	2	medium	v1	4:1 8:1	4_pronouns/Pronoun objects:1; 8_clause_structure_word_order/Subordinate clauses/Coordinate clauses:1	1	
+noun.noun_noun_nominative	soft	noun	2_nouns_cases	genitive_required	genitive_required	low	1	3	low (against dev evidence)	v1	2:1 9:1 8:1	2_nouns_cases/Case System/Genitive uatha:1; 9_questions_negations/Wh- questions:1; 8_clause_structure_word_order/Relative clauses/Word order inside relatives:1	18	noun + noun genitive; hits spread 2, 8, 9
+determiner.na_lenited	hard	determiner	5_articles_determiners	article_mutation	article_mutation	low	0	0	low (id+message only)	v1			0	
+pron.bi_object_pronoun	hard	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	0	low (id+message only)	v1			0	
+clause.go_for_relative	soft	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	low	0	0	low (id+message only)	v1			4	
+copula.bi_nosubj_pred	hard	copula	4_pronouns	subject_presence	subject_presence	medium	1	1	medium	v1	4:1	4_pronouns/Personal pronouns:1	0	
+pron.transitive_one_argument	soft	pron	4_pronouns	subject_presence	subject_presence	low	1	3	low (against dev evidence)	v1	1:2 4:1	1_verbal_morphology/Tenses & moods/Imperative:2; 4_pronouns/Personal pronouns:1	0	same as verb_needs_subject
+pron.fronted_pronoun_gender	hard	pron	2_nouns_cases	gender_pronoun_agreement	gender_pronoun_agreement	medium	1	1	medium	v1	2:1	2_nouns_cases/Gender:1	0	
+compare.superlative_positive	hard	compare	3_adjectives_comparison	comparison	comparison	high	3	3	high	v1	3:3	3_adjectives_comparison/Comparative and superlative degrees:3	1	
+compare.comp_correlative	hard	compare	3_adjectives_comparison	comparison	comparison	low	0	0	low (id+message only)	v1			0	
+compare.comp_cleft_positive	hard	compare	3_adjectives_comparison	comparison	comparison	medium	1	1	medium	v1	3:1	3_adjectives_comparison/Comparative and superlative degrees:1	0	
+compare.is_maith_e_a	soft	compare	3_adjectives_comparison	comparison	comparison	low	0	0	low (id+message only)	v1			0	
+noun.gen_before_inf_a	hard	noun	2_nouns_cases	genitive_misplaced	genitive_misplaced	low	0	0	low (id+message only)	v1			0	
+noun.cen_genitive	hard	noun	2_nouns_cases	genitive_misplaced	genitive_misplaced	low	0	0	low (id+message only)	v1			0	Cén + genitive: 2 case vs 9 wh-questions
+noun.gen_object_of_verb	hard	noun	2_nouns_cases	genitive_misplaced	genitive_misplaced	low	0	0	low (id+message only)	v1			0	
+noun.gen_after_verb	hard	noun	2_nouns_cases	genitive_misplaced	genitive_misplaced	low	0	0	low (id+message only)	v1			0	
+noun.gen_after_numeral	hard	noun	2_nouns_cases	genitive_misplaced	genitive_misplaced	low	0	0	low (id+message only)	v1			0	
+noun.gen_after_sin	hard	noun	2_nouns_cases	genitive_misplaced	genitive_misplaced	low	0	0	low (id+message only)	v1			0	
+noun.gen_poss_after_verb	hard	noun	2_nouns_cases	genitive_misplaced	genitive_misplaced	low	0	0	low (id+message only)	v1			0	
+noun.gen_conjunct	hard	noun	2_nouns_cases	genitive_misplaced	genitive_misplaced	low	0	0	low (id+message only)	v1			0	
+noun.gen_poss_object	hard	noun	2_nouns_cases	genitive_misplaced	genitive_misplaced	low	0	0	low (id+message only)	v1			0	
+determiner.na_singular_noun	hard	determiner	5_articles_determiners	definite_article	definite_article	low	1	4	low (against dev evidence)	v1	2:3 5:1	2_nouns_cases/Noun + adjective agreement/Iolra ginideach:2; 2_nouns_cases/Case System/Genitive iolra:1; 5_articles_determiners/Article in prepositional contexts:1	2	article number: 5 vs 2 (dev pairs are genitive-plural items)
+determiner.an_unlenited_plural	soft	determiner	5_articles_determiners	definite_article	definite_article	high	3	4	high	v1	5:3 2:1	5_articles_determiners/Definite article:2; 5_articles_determiners/Determiners:1; 2_nouns_cases/Case System/(was Nominative):1	2	
+noun.gen_modifier_nominative	soft	noun	2_nouns_cases	genitive_required	genitive_required	low	0	1	low (against dev evidence)	v1	8:1	8_clause_structure_word_order/Relative clauses/Word order inside relatives:1	30	genitive modifier; one incidental hit in 8
+noun.gen_vn_noun_modifier	soft	noun	2_nouns_cases	genitive_required	genitive_required	low	0	0	low (id+message only)	v1			1	
+noun.gen_conjunct_mirror	soft	noun	2_nouns_cases	genitive_required	genitive_required	low	0	0	low (id+message only)	v1			1	
+noun.adj_masc_lenited	hard	noun	2_nouns_cases	adjective_agreement_singular	adjective_agreement_singular	medium	1	1	medium	v1	2:1	2_nouns_cases/Noun + adjective agreement/Uatha ainmneach:1	11	
+pron.bi_participle_no_subject	hard	pron	4_pronouns	subject_presence	subject_presence	low	0	0	low (id+message only)	v1			0	
+pron.verb_needs_subject_present	hard	pron	4_pronouns	subject_presence	subject_presence	low	2	10	low (against dev evidence)	v1	1:8 4:2	1_verbal_morphology/Tenses & moods/Imperative:3; 1_verbal_morphology/Tenses & moods/Present habitual:2; 1_verbal_morphology/Tenses & moods/Past Habitual:2	4	same as verb_needs_subject
+clause.cleft_missing_copula	hard	clause	7_copula_bí	clefts_and_omission	clefts_and_omission	low	0	2	low (against dev evidence)	v1	8:2	8_clause_structure_word_order/Basic VSO order:2	0	missing Is in a cleft: 7 vs 8 (dev pairs labelled Basic VSO)
+clause.toisc_ni	hard	clause	8_clause_structure_word_order	adverbial_clauses	adverbial_clauses	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Subordinate clauses/Causal clauses:1	0	
+clause.suil_is_go	hard	clause	8_clause_structure_word_order	adverbial_clauses	adverbial_clauses	medium	2	2	medium	v1	8:2	8_clause_structure_word_order/Verbal nouns/For purpose clauses:2	0	
+adverb.go_bad_adverb	hard	adverb	11_adverbs_modifiers	go_adverbs	go_adverbs	high	5	5	high	v1	11:5	11_adverbs_modifiers/Manner adverbs without go:4; 11_adverbs_modifiers/Non-manner adverbs with go:1	0	
+number.ordinal_no_fada	hard	number	6_numbers	ordinals	ordinals	medium	2	2	medium	v1	6:2	6_numbers/Ordinal numbers:2	0	
+noun.vocative_unslender	hard	noun	2_nouns_cases	vocative_and_dative	vocative_and_dative	medium	2	2	medium	v1	2:2	2_nouns_cases/Case System/Vocative:2	0	
+noun.ar_fused_lenition	hard	noun	4_pronouns	possessives	possessives	high	3	3	high	v1	4:3	4_pronouns/Possessive adjectives/With prepositions (reamhfhocal + aidiacht shealbhach):2; 4_pronouns/Progressive functions/is this reflexive?:1	0	
+question.conas_bare_verb	hard	question	9_questions_negations	wh_and_indirect_questions	wh_and_indirect_questions	medium	1	1	medium	v1	9:1	9_questions_negations/Wh- questions:1	0	
+noun.gur_h_noun	hard	noun	10_discourse_sentence_types	clefts_focus	clefts_focus	medium	1	1	medium	v1	10:1	10_discourse_sentence_types/Embedded clefts:1	0	
+clause.gan_ann_ach	hard	clause	8_clause_structure_word_order	adverbial_clauses	adverbial_clauses	high	4	4	high	v1	8:4	8_clause_structure_word_order/Subordinate clauses/Subordinate clauses with agus:4	0	
+verb.autonomous_lenited	hard	verb	1_verbal_morphology	verb_mutation	verb_mutation	medium	1	1	medium	v1	1:1	1_verbal_morphology/Tenses & moods/Past:1	0	
+adverb.go_before_adverb	hard	adverb	11_adverbs_modifiers	go_adverbs	go_adverbs	low	0	0	low (id+message only)	v1			0	
+adverb.ro_separate	hard	adverb	11_adverbs_modifiers	degree_and_evaluative	degree_and_evaluative	low	0	0	low (id+message only)	v1			0	
+adverb.adverb_hyphen	hard	adverb	11_adverbs_modifiers	degree_and_evaluative	degree_and_evaluative	medium	1	1	medium	v1	11:1	11_adverbs_modifiers/Evaluative adjectives used adverbially:1	0	
+copula.bi_noun_pronoun	hard	copula	7_copula_bí	is_vs_ta	is_vs_ta	low	0	0	low (id+message only)	v1			0	
+numbers.bliana_after_decade	hard	numbers	6_numbers	numerals	numerals	low	0	0	low (id+message only)	v1			0	
+noun.article_dental_lenited	hard	noun	5_articles_determiners	article_mutation	article_mutation	low	0	1	low (against dev evidence)	v1	2:1	2_nouns_cases/Case System/Genitive uatha:1	0	as noun.dental_after_an
+clause.rel_particle_missing	soft	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	low	0	0	low (id+message only)	v1			1	
+clause.nuair_no_particle	hard	clause	8_clause_structure_word_order	adverbial_clauses	adverbial_clauses	low	0	0	low (id+message only)	v1			0	
+question.cen_fath_no_particle	hard	question	9_questions_negations	wh_and_indirect_questions	wh_and_indirect_questions	low	0	0	low (id+message only)	v1			0	
+pron.fhein_lenited	soft	pron	4_pronouns	pronoun_forms	pronoun_forms	low	0	0	low (id+message only)	v1			6	
+copula.bi_emph_pp_possession	hard	copula	7_copula_bí	is_vs_ta	is_vs_ta	low	0	0	low (id+message only)	v1			0	
+copula.copula_unemphatic_name	hard	copula	7_copula_bí	clefts_and_omission	clefts_and_omission	low	0	0	low (id+message only)	v1			0	
+question.ar_bith_positive	hard	question	1_verbal_morphology	negation_polarity	particles_dependent_forms	low	0	1	low (against dev evidence)	v1	8:1	8_clause_structure_word_order/Relative clauses/Word order inside relatives:1	0	ar bith is a polarity item (1/negation_polarity) vs 9; one hit in 8
+verb.conj2_ending_on_conj1_stem	hard	verb	1_verbal_morphology	verb_forms	verb_forms	medium	1	1	medium	v1	1:1	1_verbal_morphology/Tenses & moods/Present habitual:1	0	
+verb.imperative_pl_ig	hard	verb	1_verbal_morphology	verb_forms	verb_forms	medium	1	1	medium	v1	1:1	1_verbal_morphology/Tenses & moods/Imperative:1	0	
+question.ar_conditional	hard	question	1_verbal_morphology	particles_dependent_forms	particles_dependent_forms	medium	1	1	medium	v1	1:1	1_verbal_morphology/Tenses & moods/Past Habitual:1	0	question particle by tense: 1 particles (with verb.particle) vs 9 yes/no
+verb.lenited_start_no_verb	hard	verb	1_verbal_morphology	verb_forms	verb_forms	medium	1	1	medium	v1	1:1	1_verbal_morphology/Tenses & moods/Past Habitual:1	0	
+numbers.aon_lenition	hard	numbers	6_numbers	numerals	numerals	medium	1	1	medium	v1	6:1	6_numbers/Cardinals:1	1	
+noun.eclipsing_adp_an_lenited	soft	noun	5_articles_determiners	article_in_prepositions	article_in_prepositions	low	0	0	low (id+message only)	v1			2	
+clause.a_bhfuil_ina	soft	clause	7_copula_bí	copula_forms	copula_forms	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/Relative forms of copula:1	3	
+adverb.ag_bare_adverb	soft	adverb	11_adverbs_modifiers	go_adverbs	go_adverbs	medium	2	2	medium	v1	11:2	11_adverbs_modifiers/Non-manner adverbs with go:2	0	
+noun.sa_unlenited	soft	noun	5_articles_determiners	article_in_prepositions	article_in_prepositions	low	0	3	low (against dev evidence)	v1	4:2 10:1	4_pronouns/Simple prepositions w/ an Alt:2; 10_discourse_sentence_types/Focus constructions in copula sentences:1	9	"sa + noun: 5 article in prepositions vs 4 (benchmark label ""Simple prepositions w/ an Alt"")"
+numbers.cead_lenited	soft	numbers	6_numbers	numerals	numerals	medium	1	1	medium	v1	6:1	6_numbers/Cardinals:1	0	
+copula.ta_fiu	hard	copula	7_copula_bí	copula_idioms	copula_idioms	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/Equational (Is múinteoir mé):1	0	
+compare.nonword_graded	hard	compare	3_adjectives_comparison	comparison	comparison	medium	2	2	medium	v1	3:2	3_adjectives_comparison/Comparative and superlative degrees:1; 3_adjectives_comparison/Irregular comparatives:1	2	
+clause.ag_imper_form	hard	clause	8_clause_structure_word_order	progressive_aspect	progressive_aspect	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Verbal nouns/Aspects (progressive, infinitive-like):1	0	
+copula.narbh_a	soft	copula	7_copula_bí	copula_forms	copula_forms	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/bí” for states/possession/locations:1	0	
+copula.is_maithe	hard	copula	7_copula_bí	copula_idioms	copula_idioms	low	0	2	low (against dev evidence)	v1	4:1 11:1	4_pronouns/Relative pronouns:1; 11_adverbs_modifiers/Sentential adverbs:1	0	copula idiom is maith; hits 4 and 11, one each
+adverb.an_adj_after_pron	soft	adverb	11_adverbs_modifiers	degree_and_evaluative	degree_and_evaluative	medium	1	1	medium	v1	11:1	11_adverbs_modifiers/Evaluative adjectives used adverbially:1	2	
+clause.emph_pron_verb	hard	clause	8_clause_structure_word_order	word_order	word_order	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Basic VSO order:1	0	
+noun.na_no_reading	soft	noun	5_articles_determiners	definite_article	definite_article	medium	1	1	medium	v1	5:1	5_articles_determiners/Definite article:1	0	
+adverb.prep_luath	hard	adverb	11_adverbs_modifiers	go_adverbs	go_adverbs	medium	2	2	medium	v1	11:2	11_adverbs_modifiers/Non-manner adverbs with go:1; 11_adverbs_modifiers/Manner adverbs without go:1	0	
+clause.bi_ann_alone	hard	clause	4_pronouns	subject_presence	subject_presence	medium	1	1	medium	v1	4:1	4_pronouns/Personal pronouns:1	0	
+verb.subj_only	hard	verb	1_verbal_morphology	verb_forms	verb_forms	low	0	1	low (against dev evidence)	v1	8:1	8_clause_structure_word_order/Progressive constructions:1	1	subjunctive-only form; one hit in 8
+noun.eireann_genitive	soft	noun	2_nouns_cases	vocative_and_dative	vocative_and_dative	medium	1	1	medium	v1	2:1	2_nouns_cases/Case System/Dative:1	0	
+orthography.vh_lenition	hard	orthography	core	orthography	orthography	high	0	1	fixed (cross-cutting)	v1	4:1	4_pronouns/Possessive adjectives/With nouns:1	0	
+clause.go_vn	soft	clause	8_clause_structure_word_order	verbal_nouns	verbal_nouns	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Verbal nouns/Aspects (progressive, infinitive-like):1	0	
+copula.go_maith_liom	hard	copula	7_copula_bí	copula_idioms	copula_idioms	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/Relative forms of copula:1	0	
+orthography.g_apostrophe	hard	orthography	core	orthography	orthography	high	0	1	fixed (cross-cutting)	v1	11:1	11_adverbs_modifiers/Manner adverbs without go:1	0	
+clause.nach_lenited	soft	clause	8_clause_structure_word_order	complementizers_go_gur	complementizers_go_gur	low	0	1	low (against dev evidence)	v1	10:1	10_discourse_sentence_types/Focus constructions in copula sentences:1	0	nach is a particle/complementiser: 8 (review decision; dev hit 10)
+adverb.ar_eigean_before_adj	hard	adverb	11_adverbs_modifiers	adverb_position	adverb_position	medium	1	1	medium	v1	11:1	11_adverbs_modifiers/Sentential adverbs:1	0	
+copula.is_e_go_maith	hard	copula	7_copula_bí	is_vs_ta	is_vs_ta	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/bí” for states/possession/locations:1	0	
+prep.i_prep_prep	hard	prep	4_pronouns	prepositions	prepositions	low	0	1	low (against dev evidence)	v1	11:1	11_adverbs_modifiers/Time/place adverbs:1	0	preposition rule; one dev hit in 11/time-place
+noun.bun_os_ceann	hard	noun	2_nouns_cases	vocative_and_dative	vocative_and_dative	medium	1	1	medium	v1	2:1	2_nouns_cases/Case System/Dative:1	0	
+adjective.nios_subj_only	hard	adjective	3_adjectives_comparison	comparison	comparison	medium	1	1	medium	v1	3:1	3_adjectives_comparison/Comparative and superlative degrees:1	0	
+mutation.a_nasal_t	hard	mutation	4_pronouns	progressive_possessive	progressive_possessive	medium	2	2	medium	v1	4:2	4_pronouns/Progressive functions/is this reflexive?:2	0	
+number.dha_duine_dheag	hard	number	6_numbers	numerals	numerals	medium	1	1	medium	v1	6:1	6_numbers/Personal numerals:1	0	
+verb.mono_ending_polysyllabic	hard	verb	1_verbal_morphology	verb_forms	verb_forms	high	3	3	high	v1	1:3	1_verbal_morphology/Tenses & moods/Present habitual:2; 1_verbal_morphology/Tenses & moods/Past Habitual:1	0	
+copula.ta_pron_noun	hard	copula	7_copula_bí	is_vs_ta	is_vs_ta	medium	1	1	medium	v1	7:1	7_copula_bí/Copula uses/Equational (Is múinteoir mé):1	0	
+adverb.go_h_noun	hard	adverb	10_discourse_sentence_types	clefts_focus	clefts_focus	medium	1	1	medium	v1	10:1	10_discourse_sentence_types/Embedded clefts:1	0	
+clause.bare_adj_noun	hard	clause	11_adverbs_modifiers	go_adverbs	go_adverbs	medium	1	1	medium	v1	11:1	11_adverbs_modifiers/Manner adverbs without go:1	0	unclear statement; follows its one dev hit (11)
+clause.rel_poss_no_particle	hard	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Relative clauses/Word order inside relatives:1	0	
+v2.unknown_verb_form	soft	v2	1_verbal_morphology	verb_forms	verb_forms	high	35	35	high	v2	1:35	1_verbal_morphology/Tenses & moods/Present habitual:13; 1_verbal_morphology/Tenses & moods/Future:13; 1_verbal_morphology/Tenses & moods/Past Habitual:4	4	
+v2.unknown_superlative	hard	v2	3_adjectives_comparison	comparison	comparison	low	0	0	low (id+message only)	v2			0	
+v2.d_before_nonpast	hard	v2	1_verbal_morphology	d_prefix	d_prefix	low	0	0	low (id+message only)	v2			0	
+v2.an_lenited_past	hard	v2	1_verbal_morphology	particles_dependent_forms	particles_dependent_forms	medium	1	1	medium	v2	1:1	1_verbal_morphology/Tenses & moods/Past:1	0	as question.ar_conditional
+v2.os_thar_ceann	hard	v2	2_nouns_cases	vocative_and_dative	vocative_and_dative	medium	1	1	medium	v2	2:1	2_nouns_cases/Case System/Dative:1	0	
+v2.n_hyphen_consonant	hard	v2	2_nouns_cases	genitive_plural	genitive_plural	low	0	0	low (id+message only)	v2			0	
+v2.num_wrong_mutation	hard	v2	6_numbers	numerals	numerals	low	0	0	low (id+message only)	v2			0	
+v2.ag_d_apostrophe	hard	v2	1_verbal_morphology	d_prefix	d_prefix	low	0	0	low (id+message only)	v2			0	
+v2.toisc_vn	hard	v2	8_clause_structure_word_order	verbal_nouns	verbal_nouns	low	0	0	low (id+message only)	v2			0	
+v2.sula_sular	hard	v2	8_clause_structure_word_order	adverbial_clauses	adverbial_clauses	low	0	0	low (id+message only)	v2			0	
+v2.comma_is_go	hard	v2	8_clause_structure_word_order	adverbial_clauses	adverbial_clauses	low	0	0	low (id+message only)	v2			0	
+v2.ar_b_apostrophe	hard	v2	1_verbal_morphology	particles_dependent_forms	particles_dependent_forms	low	0	0	low (id+message only)	v2			0	
+v2.go_copula_pred	hard	v2	8_clause_structure_word_order	complementizers_go_gur	complementizers_go_gur	low	0	0	low (id+message only)	v2			0	code fires on any go + copula predicate, only the message mentions saying verbs: stays 8
+v2.go_lenited_word	hard	v2	8_clause_structure_word_order	complementizers_go_gur	complementizers_go_gur	low	0	0	low (id+message only)	v2			0	
+v2.vn_expected	hard	v2	8_clause_structure_word_order	verbal_nouns	verbal_nouns	low	0	0	low (id+message only)	v2			0	
+v2.complement_no_particle	hard	v2	10_discourse_sentence_types	reported_speech	reported_speech	low	0	0	low (id+message only)	v2			0	
+v2.ata_lenition	hard	v2	7_copula_bí	copula_forms	copula_forms	low	0	0	low (id+message only)	v2			0	
+v2.is_iomai_plural	hard	v2	2_nouns_cases	nominative_number	nominative_number	low	0	0	low (id+message only)	v2			0	
+v2.is_minic_mid	hard	v2	11_adverbs_modifiers	adverb_position	adverb_position	low	0	0	low (id+message only)	v2			0	
+v2.go_adverb_missing	hard	v2	11_adverbs_modifiers	go_adverbs	go_adverbs	low	0	0	low (id+message only)	v2			0	
+v2.deanai_bare	hard	v2	11_adverbs_modifiers	go_adverbs	go_adverbs	low	0	0	low (id+message only)	v2			0	
+v2.i_go	hard	v2	4_pronouns	prepositions	prepositions	low	0	0	low (id+message only)	v2			0	
+v2.question_word_after_noun	hard	v2	9_questions_negations	wh_and_indirect_questions	wh_and_indirect_questions	high	3	3	high	v2	9:3	9_questions_negations/Indirect questions:3	0	evidence 9/Indirect questions; content is a missing relative a (8)
+v2.is_incomplete	hard	v2	7_copula_bí	clefts_and_omission	clefts_and_omission	low	0	0	low (id+message only)	v2			0	
+v2.niorbh_no_lenition	hard	v2	7_copula_bí	copula_forms	copula_forms	low	0	0	low (id+message only)	v2			1	
+v2.copula_pron_adverb	hard	v2	7_copula_bí	is_vs_ta	is_vs_ta	low	0	0	low (id+message only)	v2			0	
+v2.don_masc_s	hard	v2	5_articles_determiners	article_in_prepositions	article_in_prepositions	low	0	0	low (id+message only)	v2			0	
+clause.inf_a_lenition	hard	clause	8_clause_structure_word_order	verbal_nouns	verbal_nouns	medium	2	2	medium	v1	8:2	8_clause_structure_word_order/Verbal nouns/Causal VN clauses:2	0	
+clause.agus_pronoun	soft	clause	8_clause_structure_word_order	coordination	coordination	low	0	0	low (id+message only)	v1			0	
+clause.neg_h	soft	clause	7_copula_bí	copula_forms	copula_forms	low	0	0	low (id+message only)	v1			0	
+clause.va_lenition	soft	clause	8_clause_structure_word_order	verbal_adjectives	verbal_adjectives	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Verbal nouns/As adjectives:1	12	
+clause.ag_verbal_noun	soft	clause	8_clause_structure_word_order	progressive_aspect	progressive_aspect	medium	2	2	medium	v1	8:2	8_clause_structure_word_order/Progressive constructions:1; 8_clause_structure_word_order/Verbal nouns/Aspects (progressive, infinitive-like):1	9	
+clause.temporal_order	hard	clause	8_clause_structure_word_order	word_order	word_order	high	3	3	high	v1	8:3	8_clause_structure_word_order/Other orders / marked structures:3	0	
+clause.relative_temporal	soft	clause	8_clause_structure_word_order	word_order	word_order	medium	2	2	medium	v1	8:2	8_clause_structure_word_order/Other orders / marked structures:2	2	
+clause.verb_in_noun_slot	soft	clause	8_clause_structure_word_order	verbal_nouns	verbal_nouns	high	7	8	high	v1	8:7 1:1	8_clause_structure_word_order/Verbal nouns/For purpose clauses:4; 8_clause_structure_word_order/Verbal nouns/As nouns:3; 1_verbal_morphology/Tenses & moods/Past Habitual:1	5	
+clause.invented_vn	soft	clause	8_clause_structure_word_order	verbal_nouns	verbal_nouns	high	3	3	high	v1	8:3	8_clause_structure_word_order/Verbal nouns/As nouns:2; 8_clause_structure_word_order/Progressive constructions:1	2	
+clause.toisc_a	hard	clause	8_clause_structure_word_order	verbal_nouns	verbal_nouns	high	4	4	high	v1	8:4	8_clause_structure_word_order/Verbal nouns/Causal VN clauses:4	0	
+clause.go_nach	hard	clause	8_clause_structure_word_order	complementizers_go_gur	complementizers_go_gur	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Subordinate clauses/Temporal clauses:1	0	
+clause.two_finite_verbs	hard	clause	8_clause_structure_word_order	word_order	word_order	medium	2	3	medium	v1	8:2 9:1	8_clause_structure_word_order/Subordinate clauses/Complement clauses:1; 8_clause_structure_word_order/Subordinate clauses/Causal clauses:1; 9_questions_negations/Yes/No questions:1	0	
+clause.vn_pronoun_object	hard	clause	4_pronouns	progressive_possessive	progressive_possessive	low	0	2	low (against dev evidence)	v1	8:2	8_clause_structure_word_order/Verbal nouns/Aspects (progressive, infinitive-like):2	3	4 progressive possessive (pronoun object of VN) vs 8 verbal nouns (evidence)
+clause.prep_pronoun_no_eclipsis	hard	clause	4_pronouns	prepositions	prepositions	low	0	1	low (against dev evidence)	v1	8:1	8_clause_structure_word_order/Progressive constructions:1	0	4 prepositional pronouns vs 8 (one dev hit)
+clause.va_masc	hard	clause	8_clause_structure_word_order	verbal_adjectives	verbal_adjectives	medium	2	2	medium	v1	8:2	8_clause_structure_word_order/Verbal nouns/As adjectives:2	0	
+clause.dep_form_after_a	hard	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	medium	2	2	medium	v1	8:2	8_clause_structure_word_order/Relative clauses/Direct vs. indirect:2	0	
+clause.ce_noun	hard	clause	9_questions_negations	wh_and_indirect_questions	wh_and_indirect_questions	medium	1	2	medium	v1	9:1 8:1	9_questions_negations/Wh- questions:1; 8_clause_structure_word_order/Subordinate clauses/Concessive clauses:1	0	
+clause.wh_needs_verb	hard	clause	9_questions_negations	wh_and_indirect_questions	wh_and_indirect_questions	low	0	1	low (against dev evidence)	v1	8:1	8_clause_structure_word_order/Subordinate clauses/Concessive clauses:1	0	wh-word needs a verb: 9 (content) vs 8 (one dev hit)
+clause.na_imperative	soft	clause	8_clause_structure_word_order	relative_clauses	relative_clauses	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Relative clauses/Negative relatives:1	12	
+clause.maith_le	hard	clause	7_copula_bí	copula_idioms	copula_idioms	low	0	1	low (against dev evidence)	v1	8:1	8_clause_structure_word_order/Basic VSO order:1	0	copula idiom is maith le; one hit in 8
+clause.bi_noun_predicate	hard	clause	7_copula_bí	is_vs_ta	is_vs_ta	medium	2	3	medium	v1	7:2 8:1	7_copula_bí/Copula uses/Equational (Is múinteoir mé):2; 8_clause_structure_word_order/Other orders / marked structures:1	0	
+clause.is_pron_noun	hard	clause	7_copula_bí	is_vs_ta	is_vs_ta	low	0	1	low (against dev evidence)	v1	8:1	8_clause_structure_word_order/Other orders / marked structures:1	0	is é + bare noun is a copula predicate (7); one hit in 8
+clause.opinion_a	hard	clause	8_clause_structure_word_order	complementizers_go_gur	complementizers_go_gur	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Subordinate clauses/Complement clauses:1	0	
+clause.time_tense	soft	clause	1_verbal_morphology	tense_mood_choice	verb_forms	low	0	2	low (against dev evidence)	v1	8:2	8_clause_structure_word_order/Subordinate clauses/Coordinate clauses:1; 8_clause_structure_word_order/Relative clauses/Word order inside relatives:1	2	tense vs time adverb; dev hits are incidental clause pairs
+clause.causal_go	hard	clause	8_clause_structure_word_order	adverbial_clauses	adverbial_clauses	medium	1	1	medium	v1	8:1	8_clause_structure_word_order/Subordinate clauses/Causal clauses:1	0	
+orthography.impossible_mutation	hard	orthography	core	orthography	orthography	high	0	17	fixed (cross-cutting)	v1	1:9 4:5 2:1 5:1 8:1	1_verbal_morphology/Tenses & moods/Past:4; 1_verbal_morphology/Tenses & moods/Future:3; 4_pronouns/Possessive adjectives/With nouns:2	5	
+label.tense	hard	label	core	label	label	high	0	0	fixed (cross-cutting)	v1			0	
+label.mutation	hard	label	core	label	label	high	0	0	fixed (cross-cutting)	v1			0	
+label.not_verb	hard	label	core	label	label	high	0	0	fixed (cross-cutting)	v1			0	
+label.lemma_form	hard	label	core	label	label	high	0	0	fixed (cross-cutting)	v1			0	
+label.unknown_form	hard	label	core	label	label	high	0	0	fixed (cross-cutting)	v1			0	

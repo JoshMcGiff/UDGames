@@ -1,0 +1,9 @@
+# not versioned: fetched by `udgames fetch-data ga` (IDT, BuNaMo), or distributed separately (Irish BLiMP and its parses).
+# Only mutation_rules.tsv ships with the pack.
+*.conllu
+bunamo_data/
+benchmark.tsv
+parses_*.json
+native_flags_*.json
+.fetch-*
+blimp_split_test.tsv

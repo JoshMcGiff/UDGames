@@ -1,0 +1,68 @@
+# 15_verb_forms / verb_forms: the verb form an auxiliary selects (beyond BLiMP: everyday learner errors).
+- id: verbform.modal_inflected
+  level: hard
+  phenomenon: 15_verb_forms
+  feature: verb_forms
+  origin: y4
+  status: new
+  statement: "A modal (can, will, should ...) takes the bare verb (can go, not can goes / can went)."
+  good: {text: "She can swim.", split: constructed}
+  bad: {text: "She can swims.", split: constructed}
+  blimp: []
+  kind: sequence
+  seq:
+    - {form_in: modals, upos: AUX}
+    - {form_in: neg, opt: true}
+    - {upos: ADV, opt: true}
+    - {tag: [VBZ, VBD], upos: VERB}
+  msg: "'{self} … {target}': a modal takes the bare verb"
+- id: verbform.do_inflected
+  level: soft
+  phenomenon: 15_verb_forms
+  feature: verb_forms
+  origin: y4
+  status: new
+  statement: "Do-support (do, does, did) takes the bare verb (did go, not did went)."
+  good: {text: "Did you see it?", split: constructed}
+  bad: {text: "Did you saw it?", split: constructed}
+  blimp: []
+  kind: sequence
+  seq:
+    - {lemma: do, upos: AUX}
+    - {form_in: neg, opt: true}
+    - {upos: [ADV, PRON, PROPN, NOUN, DET], opt: true, repeat: true}
+    - {tag: [VBZ, VBD, VBN], upos: VERB, not: {form_re: '^(been|done|had|got|gotten)$'}}
+  exempt:
+    - {target: {dep: [amod, acl, compound]}}
+  msg: "'{self} … {target}': do-support takes the bare verb"
+- id: verbform.to_inflected
+  level: soft
+  phenomenon: 15_verb_forms
+  feature: verb_forms
+  origin: y4
+  status: new
+  statement: "An infinitive is 'to' + the bare verb (to go, not to goes). A past form (to went) is caught only when the parser tags it as a past tense, which Stanza mostly does not."
+  good: {text: "She decided to go home.", split: constructed}
+  bad: {text: "She decided to goes home.", split: constructed}
+  blimp: []
+  kind: sequence
+  seq:
+    - {form: to, tag: TO}
+    - {upos: ADV, opt: true}
+    - {tag: [VBZ, VBD], upos: VERB, dep: [xcomp, advcl, acl, ccomp, csubj, conj, root]}
+  msg: "'to … {target}': an infinitive takes the bare verb"
+- id: verbform.double_modal
+  level: hard
+  phenomenon: 15_verb_forms
+  feature: verb_forms
+  origin: y4
+  status: new
+  statement: "Standard English has one modal per verb group (might be able to, not might could)."
+  good: {text: "We might be able to come.", split: constructed}
+  bad: {text: "We might could come.", split: constructed}
+  blimp: []
+  kind: sequence
+  seq:
+    - {form_in: modals, upos: AUX, not: {form: ["'d", "'ll"]}}
+    - {form_in: modals, upos: AUX, not: {form: ["'d", "'ll"]}}
+  msg: "'{self} {target}': two modals in a row"

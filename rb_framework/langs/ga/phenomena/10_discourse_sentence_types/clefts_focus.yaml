@@ -1,0 +1,48 @@
+# 10_discourse_sentence_types / clefts_focus: the window-pattern rules of this file (udgames sequence rules on the retagged
+# sentence). The procedural rules of the same file are in clefts_focus.py. Behaviour identical to the original bank.
+- id: discourse.go_is_gur
+  level: soft
+  phenomenon: 10_discourse_sentence_types
+  feature: clefts_focus
+  placement_confidence: low
+  origin: v1
+  status: migrated
+  moved_from: "grammar_rules.py:369 go_is_pairs, :373 go_is_msg (go as SCONJ/PART + next token is / ba)"
+  statement: "go + the copula is gur."
+  good: {text: "[Irish BLiMP dev pair 464]", split: "rule message (no dev pair)"}
+  bad: {text: "Deir sé go is mise a rinne é.", split: "constructed (no dev pair)"}
+  kind: sequence
+  seq:
+    - {form: go, upos: [SCONJ, PART]}
+    - {form: [is, ba]}
+  msg: "'go' + the copula is 'gur' (Deir sé gur tusa atá in ann Seapáinis a labhairt)."
+- id: discourse.go_cleft_gur
+  level: hard
+  phenomenon: 10_discourse_sentence_types
+  feature: clefts_focus
+  placement_confidence: medium
+  origin: v1
+  status: migrated
+  moved_from: "grammar_rules.py:764 go_cleft_pairs, :768 go_cleft_msg (go + PRON + atá)"
+  statement: "A clefted reported clause is introduced by gur (go + is), not go."
+  good: {text: "[Irish BLiMP dev pair 464]", split: dev}
+  bad: {text: "[Irish BLiMP dev pair 464]", split: dev}
+  kind: sequence
+  seq: [{form: go}, {upos: PRON}, {form: atá}]
+  msg: "A clefted clause is introduced by 'gur' (go + is): Deir sé gur tusa atá in ann Seapáinis a labhairt."
+- id: noun.gur_h_noun
+  level: hard
+  phenomenon: 10_discourse_sentence_types
+  feature: clefts_focus
+  placement_confidence: medium
+  origin: v1
+  status: migrated
+  moved_from: "grammar_rules.py:3880 gur_h_noun_pairs, :3890 gur_h_noun_msg (gur + an h-prefixed NOUN other than hé / hí / hiad / hea)"
+  statement: "gur takes no h-prefix before a noun (gur ollamh maith é); the h belongs before pronouns (gur hé)."
+  good: {text: "[Irish BLiMP dev pair 735]", split: dev}
+  bad: {text: "[Irish BLiMP dev pair 735]", split: dev}
+  kind: sequence
+  seq:
+    - {form: gur}
+    - {upos: NOUN, form_re: '^h[aeiouáéíóú]', not: {form: [hé, hí, hiad, hea]}}
+  msg: "'{self} {target}': no h-prefix before a noun after 'gur' (gur ollamh maith é)."

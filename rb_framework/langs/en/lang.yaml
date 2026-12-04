@@ -1,0 +1,83 @@
+pack_api: 1                                             # the pack format (docs/language-pack-spec.md)
+code: en
+name: English - rule bank organised by BLiMP linguistic feature (13) + 4 features beyond BLiMP
+parser: {backend: stanza, lang: en, no_ssplit: true, batch: 2000, cache: cache/stanza.pkl}   # UD labels, the scheme of the gold treebanks the lexicon is mined from
+benchmark: {format: blimp_jsonl, path: data/blimp}      # BLiMP (Warstadt et al. 2020): 67 paradigms x 1,000 pairs; dev = index mod 4 in {0,1}, test = 2, val = 3
+treebank:                                               # the GATE: held out from mining (core/mine.py uses EWT train + GUM train/dev only), re-parsed by Stanza
+  path: [data/en_ewt-ud-dev.conllu, data/en_ewt-ud-test.conllu, data/en_gum-ud-test.conllu]
+  mode: predicted
+gate: {treebank_max_rate: 0.001, good_max_hits: 0}
+rule_dirs: [phenomena, core]                            # hashed into the rules version (udgames validate / val looks), with adapter.py + lang.yaml
+data:                                                   # everything the pack reads that is not code, only from dir (udgames fetch-data en). Nothing here is
+  dir: data                                             # versioned or redistributed: each file is downloaded from its pinned source and checked against its sha256
+  files:
+    # BLiMP (the minimal pairs), pinned to a commit
+    - {path: blimp.zip, source: 'https://github.com/alexwarstadt/blimp/archive/3e56b06fcabca9b30822fc66435fca6b1aa40bb1.zip', licence: CC BY 4.0,
+       sha256: 01b316e52f9f6c63c111f504dbe36213fa15dc90f2d58b0fd4704c1dcc4656a4, unpack: {members: 'blimp-*/data/*.jsonl', to: blimp}}
+    # UD English-EWT, pinned to commit 491be06 (the files the lexicon was mined from; after r2.17): train = mining; dev + test = the gate
+    - {path: en_ewt-ud-train.conllu, source: 'https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/491be069d36e378f67c29f183699eea88308ea42/en_ewt-ud-train.conllu', licence: CC BY-SA 4.0,
+       sha256: fa6b2c9fc048273ee52f9609bcdc5880df366b6b72847e01a353259ea78c2a37}
+    - {path: en_ewt-ud-dev.conllu, source: 'https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/491be069d36e378f67c29f183699eea88308ea42/en_ewt-ud-dev.conllu', licence: CC BY-SA 4.0,
+       sha256: ebd876f58675824910a380e1c28145739856a0d595fc44851d577d0e7047f356}
+    - {path: en_ewt-ud-test.conllu, source: 'https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/491be069d36e378f67c29f183699eea88308ea42/en_ewt-ud-test.conllu', licence: CC BY-SA 4.0,
+       sha256: 5b5df91ca23677345b941dc58d81617753e0d2d8bee12094e2a25cead3c18973}
+    # UD English-GUM, pinned to commit 8e16838 (after r2.17): train + dev = mining (entity types give subject animacy); test = the gate
+    - {path: en_gum-ud-train.conllu, source: 'https://raw.githubusercontent.com/UniversalDependencies/UD_English-GUM/8e168382a25686ca6253deb7c4ef839494ddb154/en_gum-ud-train.conllu',
+       licence: CC BY 4.0 (most documents; see the GUM README for the few with other licences), sha256: 4672bc446b6f516877b023384d2e33952bb012aca052506b197c92ddba67b78e}
+    - {path: en_gum-ud-dev.conllu, source: 'https://raw.githubusercontent.com/UniversalDependencies/UD_English-GUM/8e168382a25686ca6253deb7c4ef839494ddb154/en_gum-ud-dev.conllu',
+       licence: CC BY 4.0 (most documents; see the GUM README), sha256: ed955aa38fe62d3c2670701ef92dd577608a9a10c5ee452e6990dc3d1fe3c7ce}
+    - {path: en_gum-ud-test.conllu, source: 'https://raw.githubusercontent.com/UniversalDependencies/UD_English-GUM/8e168382a25686ca6253deb7c4ef839494ddb154/en_gum-ud-test.conllu',
+       licence: CC BY 4.0 (most documents; see the GUM README), sha256: 40854b004a1475412c8cdd0ba9536d77e4876467238d8e035718dd33bd29c1e3}
+    # VerbNet 3.4 (University of Colorado CLEAR), pinned to a commit of github.com/cu-clear/verbnet
+    - {path: verbnet.zip, source: 'https://github.com/cu-clear/verbnet/archive/ae8e9cfdc2c0d3414b748763612f1a0a34194cc1.zip',
+       licence: VerbNet licence (free for research and commercial use, with attribution; see the repository), sha256: e8e57ffa21189ed7e114a15c1c42a2103d577d5d710d7f065216d9269b1bad26,
+       unpack: {members: 'verbnet-*/verbnet3.4/*.xml', to: verbnet3.4}}
+    # Open English WordNet 2024 (Global WordNet Association), the release file
+    - {path: english-wordnet-2024.xml.gz, source: 'https://github.com/globalwordnet/english-wordnet/releases/download/2024-edition/english-wordnet-2024.xml.gz',
+       licence: CC BY 4.0, sha256: e1f633b0a93758cae34ea27c44c4dad310a8af2467b155f99dd6673af697e875}
+    # first names by gender (Kantrowitz & Ross 1991, as distributed in nltk_data), pinned to a commit
+    - {path: names.zip, source: 'https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/corpora/names.zip',
+       licence: 'names corpus (Kantrowitz & Ross, 1991): free use with attribution, see its README', sha256: 0eec7e958b34982662b8f05824ae64642dea097b08057ade65c252191c5fe7ca,
+       unpack: {members: 'names/*.txt', to: names}}
+    # built from the files above by adapter.prepare_data (udgames fetch-data en); not versioned
+    - {path: derived/mined.json, derived_from: en_ewt-ud-train.conllu + en_gum-ud-train.conllu + en_gum-ud-dev.conllu, licence: as the UD treebanks it counts (CC BY-SA 4.0 / CC BY 4.0)}
+    - {path: derived/verbnet.json, derived_from: verbnet.zip, licence: as VerbNet}
+    - {path: derived/wn/wn.db, derived_from: english-wordnet-2024.xml.gz, licence: CC BY 4.0}
+tag_number: {NNS: pl, NNPS: pl, NN: sg, NNP: sg}
+# word lists used by the YAML rules (form_in / lemma_in) and value maps
+lists:
+  irregular_plural: [alumni, analyses, appendices, axes, bacteria, cacti, calves, children, crises, criteria, curricula, data, dice, elves, feet, fungi,
+    geese, genera, halves, hooves, hypotheses, indices, knives, larvae, leaves, lice, lives, loaves, media, men, mice, nuclei, oases, octopi, oxen, paralyses,
+    people, phenomena, radii, scarves, selves, shelves, stimuli, syllabi, synopses, syntheses, teeth, theses, thieves, vertebrae, wives, wolves, women]
+  irregular_singular: [actress, address, alumnus, analysis, appendix, atlas, ax, axis, bacterium, beach, bench, bias, boss, box, branch, brush, bus, business,
+    cactus, calf, campus, canvas, child, chorus, church, circus, class, coach, crisis, criterion, cross, curriculum, die, dish, ditch, dress, elf, focus,
+    foot, fox, fungus, gas, genus, glass, goose, guess, half, hippopotamus, hoof, hypothesis, index, kiss, knife, larva, leaf, lens, life, loaf, louse,
+    lunch, man, mass, match, medium, mix, mouse, nucleus, oasis, octopus, ox, paralysis, pass, patch, peach, person, phenomenon, press, princess, process,
+    radius, scarf, self, shelf, sketch, speech, status, stimulus, syllabus, synopsis, synthesis, tax, thesis, thief, tooth, tuxedo, vertebra, virus, waitress,
+    walrus, watch, wife, wish, witch, wolf, woman]
+  number_ambiguous: [data, media, staff, personnel, aircraft, deer, fish, means, moose, news, offspring, police, series, sheep, species]
+  det_sg: [this, that]
+  det_pl: [these, those]
+  det_number: {this: sg, that: sg, these: pl, those: pl}
+  be_forms: [is, are, was, were, '''s', be, been]
+  neg: [n't, not, never]
+  strong_quant: [each, every, most, both, neither, all]
+  all_following: [of, the, these, those, this, kinds, sorts]
+  qnum: [lot, fewer, one, two, three, four, five, six, seven, eight, nine, ten, some, many, few, several, most, all, both, each, another, more]
+  rel_pron: [that, who, which]
+  modals: [can, could, will, would, shall, should, may, might, must, ca, wo, sha, '''ll', '''d']
+  numerals_pl: [two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, twenty, thirty, forty, fifty, hundred,
+    thousand, several, many, few, both]
+  num_number: {two: pl, three: pl, four: pl, five: pl, six: pl, seven: pl, eight: pl, nine: pl, ten: pl, eleven: pl, twelve: pl, twenty: pl, thirty: pl,
+    forty: pl, fifty: pl, several: pl, many: pl, few: pl, both: pl, a: sg, an: sg, every: sg, each: sg, another: sg}
+  sg_det: [a, an, every, each, another]
+  a_quant: [few, lot, couple, number, dozen, hundred, thousand, million, billion, great, good, total, series, variety, handful, majority, bunch, pair, set,
+    range, host, couple, number, little, whole]
+  consonant_sound_vowel_letter: [one, once, one-time, university, universities, unique, user, users, union, unit, units, uniform, usual, usually, useful,
+    usage, utility, unicorn, unified, universal, universe, united, euro, euros, european, eulogy, ewe, uranium, urinal, use, used, utensil, ubiquitous,
+    uterus, utopia, ufo, eucalyptus, euphemism, unanimous]
+  vowel_sound_consonant_letter: [hour, hours, hourly, honest, honestly, honor, honour, honorable, honourable, honorary, heir, heiress, herb, herbs, x-ray,
+    mba, fbi, nba, nfl, mri, sms, nhs, html, fda, hmo, llc, mp3, rsvp, s, x, f, h, l, m, n, r]
+  obj_pron: [me, him, us, them]
+  subj_pron: [i, he, she, we, they]
+  comparative_words: [more, most, less, least]

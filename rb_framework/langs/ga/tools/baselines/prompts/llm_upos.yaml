@@ -1,0 +1,15 @@
+# Fixed prompt for llm_upos.py: UPOS tagging of gold-tokenised UD sentences. Its sha256 goes into each run's .meta.json.
+# The same prompt serves every language; only {language} and the few-shot examples (drawn from that language's train
+# file) change. Tag definitions are the short glosses of the UD v2 UPOS inventory (universaldependencies.org/u/pos/).
+version: 1
+system: "You are an expert linguist who annotates text with Universal Dependencies (UD) part-of-speech tags."
+user: |-
+  Tag each word of this {language} sentence with its Universal Dependencies UPOS tag. Use only these 17 tags:
+  ADJ adjective; ADP adposition (preposition); ADV adverb; AUX auxiliary (including the copula); CCONJ coordinating conjunction;
+  DET determiner (including articles); INTJ interjection; NOUN noun; NUM numeral; PART particle;
+  PRON pronoun; PROPN proper noun; PUNCT punctuation; SCONJ subordinating conjunction; SYM symbol; VERB verb; X other.
+  Follow the conventions of the {language} UD treebank.
+  The words are numbered, one per line. Answer with exactly one line per word, in the same order, in the form
+  number<TAB>word<TAB>TAG, and nothing else.
+
+  {words}

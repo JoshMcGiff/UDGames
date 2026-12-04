@@ -1,0 +1,48 @@
+# 9_questions_negations / wh_and_indirect_questions: the window-pattern rules of this file (udgames sequence rules on the retagged
+# sentence). The procedural rules of the same file are in wh_and_indirect_questions.py. Behaviour identical to the original bank.
+- id: question.ca_a
+  level: soft
+  phenomenon: 9_questions_negations
+  feature: wh_and_indirect_questions
+  placement_confidence: low
+  origin: v1
+  status: migrated
+  moved_from: "grammar_rules.py:154 ca_a_pairs, :158 ca_a_msg (cá + next token a)"
+  statement: "No relative particle a after cá."
+  good: {text: "[Irish BLiMP dev pair 675]", split: "rule message (no dev pair)"}
+  bad: {text: "Cá a raibh tú?", split: "rule message (no dev pair)"}
+  kind: sequence
+  seq: [{form: cá}, {form: a}]
+  msg: "The relative particle 'a' does not appear after 'cá' (Cá raibh tú?, not Cá a raibh tú?)."
+- id: question.conas_bare_verb
+  level: hard
+  phenomenon: 9_questions_negations
+  feature: wh_and_indirect_questions
+  placement_confidence: medium
+  origin: v1
+  status: migrated
+  moved_from: "grammar_rules.py:3871 conas_bare_verb_pairs + _NEEDS_PARTICLE (:3868), :3877 conas_bare_verb_msg"
+  statement: "conas / cathain take the particle a before a dependent verb form (Conas a bhí tú?)."
+  good: {text: "[Irish BLiMP dev pair 675]", split: dev}
+  bad: {text: "[Irish BLiMP dev pair 675]", split: dev}
+  kind: sequence
+  seq:
+    - {form: [conas, cathain]}
+    - {form: [raibh, bhfuil, ndearna, bhfaca, dtiocfadh, dtiocfaidh, bhfaighidh, bhfuair, dtáinig]}
+  msg: "'{self} {target}': a question word like '{self}' takes the particle 'a' (Conas a bhí tú?)."
+- id: clause.ce_noun
+  level: hard
+  phenomenon: 9_questions_negations
+  feature: wh_and_indirect_questions
+  placement_confidence: medium
+  origin: v1
+  status: migrated
+  moved_from: "clause_rules.py:408 ce_pairs, :418 ce_ok + CE_EXEMPT (:405), :422 ce_msg"
+  statement: "cé is followed by go / nach + a verb, or by a verb or copula, not by a bare noun."
+  good: {text: "[Irish BLiMP dev pair 360]", split: dev}
+  bad: {text: "[Irish BLiMP dev pair 360]", split: dev}
+  kind: sequence
+  seq:
+    - {form: cé}
+    - {upos: NOUN, not: {form: [mhéad, mhéid, méid, méad, acu]}}
+  msg: "'cé {target}': cé needs go / nach + a verb (Cé go raibh fadhb acu liom ...) or a verb / copula, not a bare noun."

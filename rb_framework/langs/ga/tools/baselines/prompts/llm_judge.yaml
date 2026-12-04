@@ -1,0 +1,29 @@
+# The fixed prompt of llm_baseline.py. Zero-shot: no example and no benchmark sentence in it.
+# Changing this file changes the baseline: its sha256 goes into every run's .meta.json. Fix it on dev, then leave it.
+version: 1
+system: You are an expert in the grammar of Irish (Gaeilge).
+
+# one sentence: is it correct? A sentence is flagged when the answer is the error label.
+single:
+  user: |-
+    Is the following Irish sentence grammatically correct?
+
+    Sentence: {sentence}
+
+    Answer with one word: Yes or No.
+  correct: "Yes"
+  error: "No"
+
+# two sentences, one of them wrong: which is correct? Every pair is asked twice, once in each order (counterbalanced).
+forced:
+  user: |-
+    One of these two Irish sentences is grammatically correct and the other is not. Which one is correct?
+
+    A: {a}
+    B: {b}
+
+    Answer with one letter: A or B.
+  labels: ["A", "B"]
+
+# a model without a chat template (a base model) gets  system + blank line + user + this, and the label follows it
+completion_suffix: "\nAnswer:"

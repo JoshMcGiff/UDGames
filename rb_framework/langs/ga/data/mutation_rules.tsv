@@ -1,0 +1,94 @@
+# Irish initial-mutation rules. One row per construction. Edit freely; run:  python mutation_rules.py validate ga_idt-ud-train.conllu ga_idt-ud-dev.conllu
+# source = user (from the author's notes) | proposed (mined from IDT or the Irish-BLiMP dev diagnostic: please review)
+# C = b c d f g m p s t (lenitable)   E = b c d f g p t (eclipsable)   V = vowel.   DNTLS is applied automatically to lenition rows.
+# Elision (m' d' b' before a vowel) is a different token and is not checked here.
+id	prev2	trigger	upos	feats	target	initial	expect	strength	source	note	except
+# ---------------------------------------------------------------- prepositions
+i.eclipsis	-	i	ADP	-	NOUN|ADJ	E	eclipsis	hard	user	i + eclipsis
+i.vowel	-	i|in	ADP	-	NOUN	V	none	hard	user	i becomes in before a vowel; the vowel is unchanged
+ar.lenition	-	ar	ADP	-	NOUN|ADJ	C	lenition	soft	user	ar + lenition (ar bhord); soft: ar also begins many fixed phrases that are not lenited (ar fud, ar tús, ar bun, ar son ...): IDT 594 of 743 with these exceptions listed	fáil|bith|fad|siúl|feadh|dóigh|son|fud|tús|bun|tí|bord|taispeáint|ceal|ball|maidin|cíos|cúl|teachtadh|deireadh|fónamh|maos|clé|feitheamh|fiuchadh|tonnchrith|saoire|talamh|ceant|mire|garda|cuairt|snámh|seachrán|fán|comhscéal|ndiaidh|díthiomnacht|tairiscint|bás|seilbh|conradh|cothrom|fail|tiús|television|cuma|meisce|buile
+ar.vowel	-	ar	ADP	-	NOUN	V	none	hard	user	ar + vowel: nothing
+le.hprefix	-	le	ADP	-	NOUN	V	h-prefix	soft	user	le + vowel: h-prefix
+le.consonant	-	le	ADP	-	NOUN	C	none	hard	user	le + consonant: nothing  [except: proposed from IDT disagreements: céile]	céile
+de.lenition	-	de	ADP	-	NOUN	C	lenition	hard	user	de + lenition
+do.lenition	-	do	ADP	-	NOUN	C	lenition	hard	user	do + lenition
+mar.lenition	-	mar	ADP	-	NOUN	C	lenition	soft	user	mar + lenition
+o.lenition	-	ó	ADP	-	NOUN	C	lenition	hard	user	ó + lenition
+# ---------------------------------------------------------------- other triggers from the notes
+a.vocative	-	a	PART	-	NOUN|ADJ	C	lenition	hard	user	a (vocative) + lenition: a Dhia
+a.vocative.vowel	-	a	PART	-	NOUN	V	none	hard	proposed	a (vocative) + vowel: nothing
+a.relative	-	a	PART	PronType=Rel	VERB	C	lenition|eclipsis	hard	user	a (relative) before a verb + lenition (direct) or eclipsis (indirect: a bhfuil); an unmutated consonant is flagged  [except: proposed from IDT disagreements: @auto|dúirt|deir|fuair|fuarthas]	@auto|dúirt|deir|fuair|fuarthas|déarfaidh|déarfadh|déarfá|déarfainn|dúramar|deirim|deireann
+a.verb.any	-	a	PART	-	VERB	C	lenition|eclipsis	soft	user	a + a finite verb: lenition or eclipsis (a bhínn); like a.relative but without needing the parser's PronType=Rel	@auto|dúirt|deir|fuair|fuarthas|déarfaidh|déarfadh|déarfá|déarfainn|dúramar|deirim|deireann
+do.verb	-	do	PART	-	VERB	C	lenition	soft	user	do (past-tense particle) + lenition
+ma.lenition	-	má	SCONJ	-	VERB	C	lenition	hard	user	má + lenition  [except: proposed from IDT disagreements: tá|@auto]	tá|@auto
+aon.lenition	-	aon	DET	-	NOUN	C	lenition	hard	user	aon + lenition (DNTLS: aon ends in n)
+ba.lenition	-	ba	AUX	-	NOUN|ADJ	C	lenition	hard	user	ba + lenition
+ni.lenition	-	ní	PART|AUX	-	VERB	C	lenition	hard	user	ní + lenition  [except: proposed from IDT disagreements: @auto_past]  [soft: 102 of 104 on IDT once autonomous future/conditional forms are no longer exempt]  [lemma exceptions from the irregular tables: abair is never mutated after ní; faigh is eclipsed there in the past, future and conditional]	@auto_past|fuair|fuaireamar|fuaireadar|fuarthas|faighidh|faighim|faigheann|faighfidh|faighfeadh|@lemma:abair|@lemma:faigh
+cuid.lenition	-	cuid	NOUN	-	ADJ	C	lenition	soft	user	cuid + lenition: cuid mhór
+go.hprefix	-	go	PART	-	ADJ	V	h-prefix	hard	user	go + h-prefix before a vowel: go hálainn
+go.consonant	-	go	PART	-	ADJ	C	none	hard	proposed	go + consonant: nothing (go maith)
+go.noun	-	go	ADP|PART|SCONJ	-	NOUN	C	none|eclipsis	soft	proposed	go + a noun: no lenition (go Corcaigh, go dtí; not go gheit)  [IDT 135 cases, 1 lenited: go chéile]	chéile
+chomh.consonant	-	chomh	ADV	-	ADJ	C	none	hard	user	chomh + nothing
+chomh.vowel	-	chomh	ADV	-	ADJ	V	h-prefix	soft	proposed	chomh + vowel: h-prefix (chomh hard); from the dev diagnostic
+# ---------------------------------------------------------------- possessive adjectives (aidiacht shealbhach)
+mo_do.lenition	-	mo|do	DET	Poss=Yes	NOUN|ADJ	C	lenition	hard	user	mo, do + lenition
+a.masc.lenition	-	a	DET	Gender=Masc;Poss=Yes	NOUN|ADJ	C	lenition	off	user	a (his) + lenition  [locked] off: 'a' (his/her/their) depends on the POSSESSOR, which the written text does not show (Stanza guessed wrongly on a hanam, a cinneadh). Needs the intended meaning.	
+a.masc.vowel	-	a	DET	Gender=Masc;Poss=Yes	NOUN	V	none	off	user	a (his) + vowel: nothing  [locked] off: 'a' (his/her/their) depends on the POSSESSOR, which the written text does not show (Stanza guessed wrongly on a hanam, a cinneadh). Needs the intended meaning.	
+a.fem.consonant	-	a	DET	Gender=Fem;Poss=Yes	NOUN|ADJ	C	none	off	user	a (her) + consonant: nothing  [locked] off: 'a' (his/her/their) depends on the POSSESSOR, which the written text does not show (Stanza guessed wrongly on a hanam, a cinneadh). Needs the intended meaning.	
+a.fem.vowel	-	a	DET	Gender=Fem;Poss=Yes	NOUN	V	h-prefix	off	user	a (her) + vowel: h-prefix  [locked] off: 'a' (his/her/their) depends on the POSSESSOR, which the written text does not show (Stanza guessed wrongly on a hanam, a cinneadh). Needs the intended meaning.	
+a.plural	-	a	DET	Number=Plur;Poss=Yes	NOUN|ADJ	E	eclipsis	off	user	a (their) + eclipsis  [locked] off: 'a' (his/her/their) depends on the POSSESSOR, which the written text does not show (Stanza guessed wrongly on a hanam, a cinneadh). Needs the intended meaning.	
+a.plural.vowel	-	a	DET	Number=Plur;Poss=Yes	NOUN	V	eclipsis	off	user	a (their) + n- before a vowel  [locked] off: 'a' (his/her/their) depends on the POSSESSOR, which the written text does not show (Stanza guessed wrongly on a hanam, a cinneadh). Needs the intended meaning.	
+ar_bhur.eclipsis	-	ár|bhur	DET	-	NOUN|ADJ	E	eclipsis	hard	user	ár, bhur + eclipsis  [IDT 100%: promoted to hard]
+ar_bhur.vowel	-	ár|bhur	DET	-	NOUN	V	eclipsis	hard	user	ár, bhur + n- before a vowel  [IDT 100%: promoted to hard]
+# ---------------------------------------------------------------- preposition + article (two-word context): ar an, ag an ...  (article rules proper are in mutation_rules.py)
+den_don.lenition	-	den|don	ADP	-	NOUN	b,c,f,g,m,p	lenition|eclipsis	hard	proposed	den, don (de/do + an) + lenition (not d, t, s); eclipsis is attested (den gcúrsa, don bhfile) and accepted, as after sa  [IDT 154/157: promoted to hard]
+den_don.vowel	-	den|don	ADP	-	NOUN	V	none	hard	user	den, don + vowel: nothing  [IDT 100%: promoted to hard]
+san.vowel	-	san	ADP	-	NOUN	V	none	hard	user	san + vowel: nothing
+faoin_on.eclipsis	-	faoin|ón	ADP	-	NOUN	b,c,f,g,p	eclipsis|lenition	hard	user	faoin, ón (faoi/ó + an) + eclipsis (lenition is also attested: ón phobal)
+faoin_on.vowel	-	faoin|ón	ADP	-	NOUN	V	none	hard	user	faoin, ón + vowel: nothing  [IDT 100%: promoted to hard]
+pron.noun.none	-	mé|tú|sé|sí|muid|sinn|sibh|siad	PRON	-	NOUN	C	none	hard	proposed	after a subject pronoun the object noun takes no mutation (Glaneann sé seomra); from the dev diagnostic	
+# ---------------------------------------------------------------- verb particles (proposed: these are the commonest triggers in the verbal-morphology pairs)
+go.verb.eclipsis	-	go	PART|SCONJ	-	VERB	E	eclipsis	hard	proposed	go + eclipsis before a verb (go bhfuil)
+go.verb.vowel	-	go	PART|SCONJ	-	VERB	V	eclipsis	hard	textbook	go + n- before a vowel (go n-ithe)  [IDT 19 of 20; the one is go hobann, an adverb]	obann
+go.verb.ms	-	go	PART|SCONJ	-	VERB	m,s,sc,sm,sp,st	none	hard	textbook	go + a verb in m or s (no eclipsis exists): nothing (go molann, go seasann; not go mholann)  [IDT 19 of 19]
+nach.ms	-	nach	PART	-	VERB	m,s,sc,sm,sp,st	none	hard	textbook	nach + a verb in m or s: nothing (nach molann, not nach mholann)  [IDT 8 of 8]
+an.question.ms	-	an	PART	-	VERB	m,s,sc,sm,sp,st	none	hard	textbook	an + a verb in m or s: nothing (An molann, not An mholann)  [IDT 2 of 2]
+mura.ms	-	mura|muna|dá	SCONJ	-	VERB	m,s,sc,sm,sp,st	none	hard	textbook	mura / dá + a verb in m or s: nothing (mura molann, dá molfadh)  [IDT 4 of 4]
+mura.vowel	-	mura|muna|dá	SCONJ	-	VERB	V	eclipsis	hard	textbook	mura / dá + a vowel: n- (mura n-ólann, dá n-ólfadh)  [textbook; no cases in IDT]
+an.question.eclipsis	-	an	PART	-	VERB	E	eclipsis	hard	proposed	an (question) + eclipsis (An mbainfidh)
+ca.eclipsis	-	cá	-	-	VERB	E	eclipsis	hard	proposed	cá + eclipsis before a verb (Cá bhfacamar, cá gcuirfidh)	
+an.question.vowel	-	an	PART	-	VERB	V	none	hard	textbook	an (question) + vowel: nothing, no n- (An itheann, not An n-itheann)  [textbook; no cases in IDT]
+nach.eclipsis	-	nach	PART	-	VERB	E	eclipsis	hard	proposed	nach + eclipsis
+nach.vowel	-	nach	PART	-	VERB	V	eclipsis	hard	proposed	nach + n- before a vowel (nach n-úsáidtear)
+past_neg.lenition	-	níor|nár	PART|AUX	-	VERB	C	lenition	hard	proposed	níor, nár + lenition	@auto_past
+gur.lenition	-	gur	PART|SCONJ|AUX	-	VERB	C	lenition	hard	textbook	gur + a past verb: lenition (gur mhol, gur thuig); an autonomous form is never lenited (gur cuireadh)  [IDT 59 lenited; the 16 unmutated are all autonomous]	@auto
+ar.question.lenition	-	ar	PART	-	VERB	C	lenition	hard	proposed	ar (past question) + lenition (Ar threisigh)  [except: proposed from IDT disagreements: @auto_past]	@auto_past
+na.imperative	-	ná	PART	-	VERB	C	none	hard	proposed	ná + imperative: nothing (Ná bain)
+na.imperative.vowel	-	ná	PART	-	VERB	V	h-prefix	soft	proposed	ná + h before a vowel (Ná habair)
+mura.eclipsis	-	mura|muna|dá	SCONJ	-	VERB	E	eclipsis	hard	proposed	mura, muna, dá + eclipsis
+# ---------------------------------------------------------------- added after reading the Irish-BLiMP DEV misses table (source = proposed: please review)
+ag.none	-	ag|as|chuig	ADP	-	NOUN|VERB	-	none	hard	proposed	ag, as, chuig + no mutation (ag bean, ag iarraidh)	
+sa.lenition	-	sa	ADP	-	NOUN	b,c,f,g,m,p	lenition|eclipsis	hard	proposed	sa (i + an) + lenition (sa charráiste) or eclipsis (sa mbaile, sa gcás: attested in IDT); an unmutated word is flagged	
+den_don.dt	-	den|don	ADP	-	NOUN	d,t	none	hard	proposed	den, don + d or t: nothing (don teach; DNTLS)  [IDT 100%: promoted to hard]	
+prep2.lenition	-	trí|roimh|faoi	ADP	-	NOUN|ADJ	C	lenition	soft	proposed	trí, roimh, faoi + lenition  [except: fixed phrases faoi deara, faoi clár]	deara|clár
+neg.vowel	-	ní|níor|nár	PART|AUX	-	VERB	V	none	soft	proposed	ní, níor, nár + vowel: nothing (Ní ullmhaínn)	
+ar_poss.eclipsis	-	inár|lenár|dár|faoinár|ónár|trínár	ADP	-	NOUN|ADJ	E	eclipsis	hard	proposed	inár, lenár, dár + eclipsis (our)  [IDT 100%: promoted to hard]	
+ar_poss.vowel	-	inár|lenár|dár|faoinár|ónár|trínár	ADP	-	NOUN	V	eclipsis	hard	proposed	inár, lenár, dár + n- before a vowel  [IDT 100%: promoted to hard]	
+ce.vowel	-	cé	-	-	VERB	V	none	soft	proposed	cé + vowel verb: nothing (Cé atá, not Cé n-atá)	
+ce.pronoun	-	cé	-	-	PRON	V	h-prefix	soft	proposed	cé + h before a pronoun (Cé hé)	
+num.dha	-	dhá|dá	NUM	-	NOUN	C	lenition	hard	proposed	dhá + lenition	
+num.3_6	-	trí|ceithre|cúig|sé	NUM	-	NOUN	C	lenition	soft	proposed	trí, ceithre, cúig, sé + lenition  [except: the numeral forms bliana, cinn are not lenited: trí bliana, trí cinn]	bliana|cinn|ceathrúna
+num.7_10	-	seacht|ocht|naoi|deich	NUM	-	NOUN	E	eclipsis	soft	proposed	seacht, ocht, naoi, deich + eclipsis	
+num.7_10.vowel	-	seacht|ocht|naoi|deich	NUM	-	NOUN	V	eclipsis	soft	proposed	seacht, ocht, naoi, deich + n- before a vowel	
+num.tens	-	fiche|tríocha|daichead|caoga|seasca|seachtó|ochtó|nócha|scór	NUM	-	NOUN	C	none	soft	proposed	fiche, tríocha ... + no mutation (tríocha póstaer)	
+num.persons	-	ochtar|naonúr|seachtar|deichniúr|triúr|ceathrar|cúigear|seisear|scór	NUM|NOUN|PROPN|ADJ|X	-	NOUN	C	none	soft	proposed	ochtar, naonúr ... + no mutation (ochtar fear)	
+ord.chead	-	chéad	NUM|ADJ	-	NOUN|ADJ	C	lenition	soft	proposed	an chéad + lenition (an chéad chéim)	
+ord.hprefix	-	dóú|tríú|ceathrú|cúigiú|séú|seachtú|ochtú|naoú|deichiú|dara	NUM|ADJ	-	NOUN	V	h-prefix	soft	proposed	ordinals + h before a vowel (an dara huair, an naoú hoisre)	
+ord.none	-	dóú|tríú|ceathrú|cúigiú|séú|seachtú|ochtú|naoú|deichiú|dara	NUM|ADJ	-	NOUN	C	none	soft	proposed	ordinals + consonant: nothing	
+prep3.lenition	-	gan|thar|um	ADP	-	NOUN|ADJ	C	lenition	off	proposed	gan, thar, um + lenition  [locked] off: IDT agrees only 72% (gan), 20% (thar: thar ceann), 87% (um)	
+# ---------------------------------------------------------------- subordinators (textbook: temporal clauses)
+sula.eclipsis	-	sula|sara	-	-	VERB	E	eclipsis	hard	user	sula / sara + eclipsis of a regular verb (sula dtiocfaidh sé)  [from the textbook passage on temporal clauses; IDT has few cases]  [IDT 18 of 18; promoted to hard]	
+sular.lenition	-	sular|sarar|sulmá|sulmar	-	-	VERB	C	lenition	soft	user	sular / sarar (before the past) and sulmá + lenition (sulmá tháinig tusa)  [textbook; IDT has only 2 cases; an autonomous past (sular seoladh) is not lenited]	@auto
+ina_rel.eclipsis	-	ina|lena|óna|trína|faoina	-	-	VERB	E	eclipsis	hard	user	ina, lena, óna + a dependent-form verb: eclipsis (ina bhfuil, lena mbíonn); from the author's review of the section 4 probe	
+
+thar.lenition	-	thar	ADP	-	NOUN|ADJ	C	lenition	soft	user	thar + lenition (thar chnoc); soft: fixed phrases thar ceann, thar cionn, thar maoil ...: IDT 77 of 102	ceann|cionn|maoil|sáile|fóir|bord|téarma|tréimhse|cinn

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "check-request.schema.json",
+  "title": "POST /check request body",
+  "type": "object",
+  "required": [
+    "text"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "type": "string",
+      "description": "the text to check: one or more sentences. At most max_chars characters (GET /health); longer is a 413."
+    },
+    "pack": {
+      "type": "string",
+      "description": "optional: the pack code the client expects; a server serving another pack answers 400 wrong_pack."
+    }
+  }
+}

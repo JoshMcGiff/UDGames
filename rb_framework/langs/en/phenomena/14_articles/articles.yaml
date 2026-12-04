@@ -1,0 +1,93 @@
+# 14_articles / articles: a/an by sound; number agreement of singular determiners and numerals (beyond BLiMP: everyday learner errors).
+- id: article.a_before_vowel
+  level: soft
+  phenomenon: 14_articles
+  feature: articles
+  origin: y4
+  status: new
+  statement: "Use 'an' before a vowel sound (an apple, an hour); 'a' before a consonant sound, including a university, a one-off."
+  good: {text: "She ate an apple.", split: constructed}
+  bad: {text: "She ate a apple.", split: constructed}
+  blimp: []
+  kind: sequence
+  seq:
+    - {form: a, upos: DET}
+    - {form_re: '^[aeiou]', upos: [NOUN, ADJ, ADV, NUM, VERB]}
+  exempt:
+    - {target: {form_in: consonant_sound_vowel_letter}}
+    - {target: {form_re: '^(uni|use|usu|uti|eu|ur[ai]|one)'}}
+  msg: "'a {target}': use 'an' before a vowel sound"
+- id: article.an_before_consonant
+  level: hard
+  phenomenon: 14_articles
+  feature: articles
+  origin: y4
+  status: new
+  statement: "Use 'a' before a consonant sound (a dog), except where the letter is silent (an hour, an honest man)."
+  good: {text: "He has a dog.", split: constructed}
+  bad: {text: "He has an dog.", split: constructed}
+  blimp: []
+  kind: sequence
+  seq:
+    - {form: an, upos: DET}
+    - {form_re: '^[bcdfgjklmnpqrstvwxyz]', upos: [NOUN, ADJ, ADV, NUM, VERB]}
+  exempt:
+    - {target: {form_in: vowel_sound_consonant_letter}}
+    - {target: {form_re: '^(hon|hour|heir)'}}
+    - {target: {form_re: '^.{1,2}$'}}                       # tokenizer splits names: 'Anna' -> 'An' 'na'
+  msg: "'an {target}': use 'a' before a consonant sound"
+- id: article.singular_determiner_plural_noun
+  level: soft
+  phenomenon: 14_articles
+  feature: articles
+  origin: y4
+  status: new
+  statement: "A, an, every, each and another take a singular noun (every day, not every days); 'a few days', 'every two weeks' are fine."
+  good: {text: "Every child likes it.", split: constructed}
+  bad: {text: "Every children likes it.", split: constructed}
+  blimp: []
+  match: {form_in: sg_det, upos: DET}
+  target: {rel: np_head_right, skip: [ADJ], skip_tag: [JJ, VBN, VBG]}
+  target_match: {upos: NOUN}
+  flag: {incompatible: true, feature: Number, self: {list: num_number}, pairs: [[sg, pl]]}
+  exempt:
+    - {after_self: {form_in: a_quant}}                       # a few days, a lot of, a couple of
+    - {after_self: {upos: NUM}}                              # every two weeks, a hundred dollars
+    - {target: {feat: {Verbish: 'yes'}}, after_target: {upos: [DET, PRON, PROPN, NUM]}}
+  msg: "'{self} … {target}': singular determiner with a plural noun"
+- id: article.numeral_singular_noun                          # numeral directly before the noun: with adjectives between, compounds and tagging errors dominate
+  level: soft
+  phenomenon: 14_articles
+  feature: articles
+  origin: y4
+  status: new
+  statement: "A numeral above one (two, several, many) takes a plural noun (two dogs, not two dog)."
+  good: {text: "I have two brothers.", split: constructed}
+  bad: {text: "I have two brother.", split: constructed}
+  blimp: []
+  match: {form_in: numerals_pl, upos: [NUM, ADJ, DET]}
+  target: {rel: np_head_right, skip: []}
+  target_match: {upos: NOUN, dep: [nsubj, obj, obl, nmod, root, conj, nsubj:pass, iobj, appos]}
+  flag: {incompatible: true, feature: Number, self: {list: num_number}, pairs: [[pl, sg]]}
+  exempt:
+    - {after_target: {upos: NOUN}}                           # noun-noun compound: 'two car garage'
+    - {target: {form_in: number_ambiguous}}
+    - {before_self: {form: [the, these, those, our, their, my, your, his, her, its]}}   # 'the two of', 'my three'
+    - {after_target: {form: [of, old]}}                      # 'two dozen of', 'three year old'
+    - {before_self: {form: a}}                               # 'a few'
+  msg: "'{self} {target}': a plural numeral needs a plural noun"
+- id: article.much_plural
+  level: hard
+  phenomenon: 14_articles
+  feature: articles
+  origin: y4
+  status: new
+  statement: "'Much' goes with uncountable nouns; a plural noun takes 'many' (many books, not much books)."
+  good: {text: "There are many books here.", split: constructed}
+  bad: {text: "There are much books here.", split: constructed}
+  blimp: []
+  kind: sequence
+  seq:
+    - {form: much, upos: [ADJ, DET]}
+    - {tag: NNS, upos: NOUN}
+  msg: "'much {target}': use 'many' with a plural noun"

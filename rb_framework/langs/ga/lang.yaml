@@ -1,0 +1,39 @@
+pack_api: 1                                             # the pack format (docs/language-pack-spec.md)
+code: ga
+name: Irish (Gaeilge) - modular pack organised by Irish BLiMP phenomenon
+parser: {backend: native}                               # the adapter parses + retags exactly like the original bank
+benchmark: {format: tsv, path: data/benchmark.tsv}        # Irish BLiMP: distributed separately, not in this repository (see data: below)
+treebank: {path: 'data/ga_idt-ud-*.conllu', mode: gold}   # IDT train + dev + test, gold parses (4,910 sentences)
+gate: {treebank_max_rate: 0.001, good_max_hits: 0}
+tiers: tiers.yaml                                       # difficulty tiers (metadata for the API, check(); no effect on the rules)
+rule_dirs: [phenomena, core, mined, data, helpers, sentence.py, rule_order.txt, tiers.yaml]   # hashed into the rules version (udgames validate / val looks), with adapter.py + lang.yaml
+data:                                                   # everything the pack reads that is not code; only from dir (udgames fetch-data ga)
+  dir: data
+  prior: ga_idt-ud-train.conllu                         # the Retagger's treebank prior
+  parse_cache: [parses_devtest.json, parses_val.json]   # Stanza parses of the benchmark sentences, merged into cache/
+  files:
+    - {path: ga_idt-ud-train.conllu, source: 'https://raw.githubusercontent.com/UniversalDependencies/UD_Irish-IDT/r2.17/ga_idt-ud-train.conllu', licence: CC BY-SA 3.0,
+       sha256: 4d3bc888ae5ca154ca13ce2605eb13e0460890f0dd194968042676291e0bcea8}       # UD Irish-IDT r2.17
+    - {path: ga_idt-ud-dev.conllu, source: 'https://raw.githubusercontent.com/UniversalDependencies/UD_Irish-IDT/r2.17/ga_idt-ud-dev.conllu', licence: CC BY-SA 3.0,
+       sha256: 82909526e8090c650074957b1237cf16c401e871c6ca70a9bfecda390a991617}
+    - {path: ga_idt-ud-test.conllu, source: 'https://raw.githubusercontent.com/UniversalDependencies/UD_Irish-IDT/r2.17/ga_idt-ud-test.conllu', licence: CC BY-SA 3.0,
+       sha256: 01aa878295cc5620e1843f27657112910d2ca402640c9afafe3ed65338610a98}
+    # BuNaMo (Irish National Morphology Database, Foras na Gaeilge), pinned to the commit the rules were built with. The
+    # Retagger reads it under the name BuNaMo-master.zip; the index is built from it by adapter.prepare_data
+    - {path: bunamo_data/BuNaMo-master.zip, source: 'https://github.com/michmech/BuNaMo/archive/335bb1016ffec116dbf817c877a07088289d5ffb.zip',
+       licence: ODbL 1.0 (database) + DbCL 1.0 (contents), sha256: 56fdc97e8cefe873d1dc8b6155cd02c7955a00b00e09cfc0d66acc5718315909}
+    - {path: bunamo_data/bunamo_index.json, derived_from: bunamo_data/BuNaMo-master.zip, licence: ODbL 1.0 (database) + DbCL 1.0 (contents)}
+    # Irish BLiMP (the minimal pairs) and the Stanza parses of its sentences: distributed separately, not in this repository.
+    # Put them in data/ by hand (or: udgames fetch-data ga --from <folder>). Without them ga still checks any text (parsing
+    # it live with Stanza) and runs on the IDT treebank; `validate` / the dev golden test need them.
+    - {path: benchmark.tsv, source: local, optional: true, licence: Irish BLiMP (its own licence; distributed separately),
+       sha256: bee5bae19d788154112a964fa9b3cac67c75f86152a38e1e1f6c4e4dfb74f53f}
+    - {path: parses_devtest.json, source: local, optional: true, licence: as Irish BLiMP (parses of its sentences),
+       sha256: b998343f89b248f565618e8b4441c7c25d474cadb9316419d2b34c7d13fa712d}
+    - {path: parses_val.json, source: local, optional: true, licence: as Irish BLiMP (parses of its sentences),
+       sha256: 258502e5bb7c880aa1ed03338dfcb4bdf6dae65e04405ac97f6c2fcc52190e43}
+    # written for the original rule bank; part of the code (MIT)
+    - {path: mutation_rules.tsv, source: pack, licence: MIT, sha256: a1028cc156983f157718196148105a1f51e0000eaf7dd042061c09dec489d4fe}
+lists:                                                  # word lists used by the YAML rules (form_in / lemma_in)
+  pp_pron: [leat, leis, leo, libh, linn, liom, léi]
+  ordinal_u: [ceathrú, céadú, cúigiú, dara, deichiú, dóú, fichiú, naoú, ochtú, seachtú, séú, tríú]

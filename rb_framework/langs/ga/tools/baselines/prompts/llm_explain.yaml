@@ -1,0 +1,31 @@
+# Fixed prompt of llm_explain.py: the LLM judge asked to explain its verdict. Zero-shot: no example and no benchmark
+# sentence in it. Its sha256 goes into every run's .meta.json. The system prompt is the judge's (prompts/llm_judge.yaml).
+version: 1
+system: You are an expert in the grammar of Irish (Gaeilge).
+
+# one sentence: is it correct, and if not, what exactly is wrong?
+single:
+  user: |-
+    Is the following Irish sentence grammatically correct? If it is not, say exactly what is wrong.
+
+    Sentence: {sentence}
+
+    Answer in exactly this format, four lines and nothing else:
+    Verdict: Correct or Incorrect
+    Error: the word or words of the sentence that are wrong, copied exactly (or "none")
+    Rule: one sentence naming the rule of Irish grammar that is broken (or "none")
+    Correction: the corrected sentence (or the same sentence if it is correct)
+
+# two sentences, one of them wrong: which is wrong, and why? Every pair is asked twice, once in each order.
+forced:
+  user: |-
+    One of these two Irish sentences is grammatically correct and the other is not.
+
+    A: {a}
+    B: {b}
+
+    Answer in exactly this format, four lines and nothing else:
+    Incorrect: A or B
+    Error: the word or words of the incorrect sentence that are wrong, copied exactly
+    Rule: one sentence naming the rule of Irish grammar that is broken
+    Correction: the incorrect sentence, corrected

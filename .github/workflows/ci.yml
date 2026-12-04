@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: tests (${{ matrix.os }}, Python ${{ matrix.python }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.10", "3.11", "3.12"]
+        include:
+          - os: windows-latest          # CRLF checkouts: the shipped data must still match its sha256, the rules version must not change
+            python: "3.12"
+    defaults:
+      run:
+        working-directory: rb_framework
+        shell: bash
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Install udgames with the test extras
+        run: python -m pip install ".[test]"
+
+      - name: Cache the Irish pack's fetched data (verified by sha256 after restoring)
+        uses: actions/cache@v4
+        with:
+          path: |
+            rb_framework/langs/ga/data/*.conllu
+            rb_framework/langs/ga/data/bunamo_data
+          key: ga-data-${{ hashFiles('rb_framework/langs/ga/lang.yaml') }}
+
+      - name: Fetch the Irish pack's data (UD Irish-IDT r2.17, BuNaMo at a pinned commit)
+        run: udgames fetch-data ga
+
+      # Irish BLiMP is distributed separately and is not here: the golden and isolation tests run on IDT only (dev is skipped)
+      - name: Unit tests and the golden test (langs/ga against langs/ga/baseline)
+        run: python -m pytest -q -rs
+
+      - name: Isolation test (a clean checkout of the commit with only fetched data)
+        if: matrix.os == 'ubuntu-latest' && matrix.python == '3.12'
+        run: python langs/ga/tools/isolation_test.py

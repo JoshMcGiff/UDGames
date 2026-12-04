@@ -1,0 +1,41 @@
+# 05_determiner_noun_agreement / determiner_number: a demonstrative agrees in number with its noun (declarative; works in any UD
+# language that marks Number on determiner and noun). The adapter's feat / chain_break hooks handle 'Verbish' plurals ('those actresses alarm X').
+- id: det.singular_with_plural_noun
+  level: soft
+  phenomenon: 05_determiner_noun_agreement
+  feature: determiner_number
+  origin: y4
+  status: new
+  statement: "A singular demonstrative (this, that) takes a singular noun."
+  good: {text: "Craig explored that grocery store.", split: constructed}
+  bad: {text: "Craig explored that grocery stores.", split: constructed}
+  blimp: [determiner_noun_agreement_1, determiner_noun_agreement_2, determiner_noun_agreement_irregular_1, determiner_noun_agreement_irregular_2,
+          determiner_noun_agreement_with_adjective_1, determiner_noun_agreement_with_adj_2, determiner_noun_agreement_with_adj_irregular_1,
+          determiner_noun_agreement_with_adj_irregular_2]
+  match: {form_in: det_sg}
+  target: {rel: np_head_right, skip: [ADJ, NUM], skip_tag: [JJ, VBN, VBG]}
+  target_match: {upos: [NOUN, PROPN]}
+  flag: {incompatible: true, feature: Number, self: {list: det_number}, pairs: [[sg, pl]]}
+  exempt:
+    - {self: {form: that}, before_self: {upos: [NOUN, PROPN, PRON]}}              # relative "that"
+    - {self: {form: that}, after_target: {upos: [VERB, AUX, ADV]}}                  # complementizer: "that dogs bark"
+    - {self: {form: that}, after_target: {form_in: rel_pron}}
+    - {self: {form: that}, target: {feat: {Verbish: 'yes'}}, after_target: {upos: [DET, PRON, PROPN, NUM]}}   # "that fires a lot"
+  msg: "'{self} {target}': singular determiner with plural noun"
+- id: det.plural_with_singular_noun
+  level: soft
+  phenomenon: 05_determiner_noun_agreement
+  feature: determiner_number
+  origin: y4
+  status: new
+  statement: "A plural demonstrative (these, those) takes a plural noun."
+  good: {text: "Those teachers left.", split: constructed}
+  bad: {text: "Those teacher left.", split: constructed}
+  blimp: [determiner_noun_agreement_1, determiner_noun_agreement_2, determiner_noun_agreement_irregular_1, determiner_noun_agreement_irregular_2,
+          determiner_noun_agreement_with_adjective_1, determiner_noun_agreement_with_adj_2, determiner_noun_agreement_with_adj_irregular_1,
+          determiner_noun_agreement_with_adj_irregular_2]
+  match: {form_in: det_pl}
+  target: {rel: np_head_right, skip: [ADJ, NUM], skip_tag: [JJ, VBN, VBG]}
+  target_match: {upos: [NOUN, PROPN]}
+  flag: {incompatible: true, feature: Number, self: {list: det_number}, pairs: [[pl, sg]]}
+  msg: "'{self} {target}': plural determiner with singular noun"

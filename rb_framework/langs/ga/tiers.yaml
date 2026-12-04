@@ -1,0 +1,27 @@
+# Difficulty tiers of the Irish pack: metadata for games and feedback, read by the public API (check() returns each flag's tier).
+# Nothing in rule behaviour depends on this file: the flags, levels, messages and the baselines are the same without it.
+#
+# The tiers are assigned by the authors and have not been validated against learner data or reviewed by a teacher.
+# STATUS: DRAFT, proposed for the authors to confirm or change. Not yet confirmed.
+#
+# A rule's tier is its entry under rules:, else its feature's under features:, else its phenomenon's under phenomena:.
+# A rule with none of these (or with null) has no tier, and the API returns tier: null for it.
+tiers: [early, middle, late]          # easiest first
+
+phenomena:
+  1_verbal_morphology: early          # past-tense lenition, d', particles + dependent forms
+  4_pronouns: early                   # pronoun forms, prepositional pronouns, subject pronouns
+  7_copula_bí: early                  # is versus tá
+  9_questions_negations: early        # question and negative particles, answering with the verb
+  3_adjectives_comparison: middle     # adjective agreement, comparative and superlative
+  5_articles_determiners: middle      # the article and the mutations it causes
+  6_numbers: middle                   # numerals and the mutations after them, personal numerals
+  8_clause_structure_word_order: middle   # word order, go / gur, relative clauses, verbal nouns
+  11_adverbs_modifiers: middle        # go + adjective adverbs, directionals, degree words
+  2_nouns_cases: late                 # the genitive, plural agreement, vocative and dative forms
+  10_discourse_sentence_types: late   # clefts and focus, reported speech
+  core: null                          # spelling, the mutation table, lexicon and parse checks: cut across tiers
+  mined: null                         # word-order hints mined from the treebank: cut across tiers
+
+features: {}                          # e.g. relative_clauses: late (overrides 8_clause_structure_word_order)
+rules: {}                             # e.g. copula.bi_cleft: late (overrides its feature and phenomenon)

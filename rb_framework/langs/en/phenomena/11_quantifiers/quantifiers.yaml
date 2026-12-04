@@ -1,0 +1,34 @@
+# 11_quantifiers / quantifiers: definiteness effect in existentials; 'no' with superlative quantifiers.
+- id: quant.there_strong_quantifier
+  level: hard
+  phenomenon: 11_quantifiers
+  feature: quantifiers
+  origin: y4
+  status: new
+  statement: "Existential 'there be' takes a weak quantifier (a, some, many, no), not a strong one (every, each, most, all)."
+  good: {text: "There aren't many lights darkening.", split: constructed}
+  bad: {text: "There aren't all lights darkening.", split: constructed}
+  blimp: [existential_there_quantifiers_1, existential_there_quantifiers_2]
+  kind: sequence
+  seq:
+    - {form: there}
+    - {form_in: be_forms}
+    - {form_in: neg, opt: true, repeat: true}
+    - {form_in: strong_quant}
+  exempt:
+    - {target: {form: all}, after_target: {form_in: all_following}}
+  msg: "strong quantifier '{target}' after existential 'there'"
+- id: quant.no_at_most
+  level: hard
+  phenomenon: 11_quantifiers
+  feature: quantifiers
+  origin: y4
+  status: new
+  statement: "'At most' / 'at least' cannot modify a numeral inside a 'no' phrase (*No man has seen at most two dogs.)."
+  good: {text: "No man has revealed more than five forks.", split: constructed}
+  bad: {text: "No man has revealed at most five forks.", split: constructed}
+  blimp: [superlative_quantifiers_1, superlative_quantifiers_2]
+  kind: sentence
+  first: {form: 'no'}
+  contains: [{form: at}, {form: [most, least]}]
+  msg: "'no ... at most/least' is not licensed"

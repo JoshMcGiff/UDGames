@@ -1,0 +1,62 @@
+# Closed grammatical classes for English, from reference grammars -- the counterpart of the textbook lists in the Irish bank.
+# Sources: Huddleston & Pullum (2002) The Cambridge Grammar of the English Language, ch.14 (raising / control / tough-movement / ECM);
+#          Postal (1974) On Raising; Levin (1993) English Verb Classes and Alternations (optional-object, particle verbs).
+# These lists are general English, written before looking at any BLiMP val/test pair, and never copied from BLiMP's generation vocabulary.
+_note: lists only; lex.py combines them with mined treebank counts and WordNet.
+
+# --- adjectives taking a to-infinitive (CGEL 14.5-14.7) ---
+tough_adj: [easy, hard, difficult, tough, impossible, simple, pleasant, unpleasant, fun, boring, tiresome, tedious, annoying, irritating,
+            exciting, amusing, interesting, nice, lovely, delightful, painful, convenient, inconvenient, awkward, dangerous, safe, comfortable,
+            uncomfortable, enjoyable, frustrating, challenging, straightforward, troublesome, agreeable, disagreeable, terrible, horrible,
+            wonderful, great, good, bad, fine, hopeless, tricky, odd, strange, weird, depressing, embarrassing, upsetting, entertaining,
+            fascinating, exhausting, relaxing, satisfying, rewarding, worthwhile, expensive, cheap, costly, a_pain]
+raising_adj: [likely, unlikely, certain, sure, bound, apt, liable, about, set, due, destined, slated, poised, fated, guaranteed, going]
+control_adj: [overjoyed, eager, willing, unwilling, reluctant, ready, able, unable, anxious, keen, determined, afraid, careful, careless, glad, happy,
+              sorry, proud, ashamed, hesitant, quick, slow, free, prepared, inclined, disinclined, desperate, impatient, content, fit, unfit,
+              ambitious, curious, delighted, pleased, thrilled, furious, intent, set_on, fortunate, lucky, smart, clever, foolish, stupid, wise,
+              brave, kind, rude, polite, mean]
+
+# --- verbs taking a to-infinitive (CGEL 14.2-14.4) ---
+raising_verb: [seem, appear, happen, tend, chance, prove, turn_out, threaten, promise, fail, begin, start, continue, cease, come, get, used,
+               need, have, ought]
+control_verb: [propose, bother, want, try, attempt, decide, hope, wish, plan, intend, refuse, agree, offer, manage, choose, dare, demand, desire, endeavour,
+               endeavor, hesitate, learn, long, pretend, prepare, resolve, strive, swear, vow, wait, yearn, aim, arrange, claim, consent,
+               struggle, seek, neglect, forget, remember, regret, love, like, hate, prefer, deserve, expect_to, volunteer, venture, mean]
+ecm_verb: [believe, consider, declare, expect, find, judge, know, presume, prove, report, show, suppose, take, think, understand, assume,
+           acknowledge, allege, ascertain, deem, estimate, feel, guess, hold, imagine, mean, perceive, recognize, recognise, reckon, reveal,
+           discover, anticipate, figure, confirm, determine, establish, deduce, conclude, maintain, predict, proclaim, prove, rule, wish,
+           want, need, like, prefer, intend]
+obj_control_verb: [spur, prod, press, commission, entreat, exhort, goad, nudge, impel, persuade, convince, force, compel, oblige, obligate, command, order, urge, ask, beg, tell, encourage, motivate, entice,
+                   inspire, induce, tempt, sway, coax, cause, help, allow, permit, enable, invite, instruct, advise, remind, warn, teach,
+                   train, challenge, dare_obj, pressure, pressure, push, implore, beseech, request, require, lead, get_obj, appoint, select,
+                   choose_obj, hire, employ, forbid, prohibit, authorize, authorise, empower, prompt, bribe, trick, coerce, talk, recruit]
+
+# --- argument structure (Levin 1993) ---
+# verbs WordNet lists as transitive-only but that drop an unspecified object freely (Levin 1.2.1 'unspecified object alternation')
+optional_object: [like, please, eat, drink, read, write, cook, bake, sing, draw, paint, knit, sew, clean, wash, iron, dust, vacuum, type, study, teach,
+                  learn, hunt, fish, steal, smoke, drive, play, win, lose, pay, give, help, understand, know, see, hear, watch, notice,
+                  remember, forget, care, change, leave, return, sell, order, serve, vote, score, park, pack, shop, dress, shave, explain,
+                  practise, practice, rehearse, pray, inquire, investigate, guess, ask, answer, wonder, approach, check, follow, visit, kill,
+                  continue, finish, start, begin, stop, open, close, move, turn, break, burn, freeze, melt, dry, cool, warm, heat, fill,
+                  empty, sink, roll, slide, bounce, spin, shake, swing, hang, rise, drop, fall, increase, decrease, grow, improve, worsen,
+                  develop, sound, smell, taste, feel, look, appear, exercise, work, fight, attack, react, respond, obey, agree, object,
+                  hide, escape, flee, descend, ascend, climb, jog, run, walk, tour, travel, cross, pass, enter, exit, follow, lead, mutter,
+                  scream, shout, yell, whisper, sigh, laugh, cry, weep]
+# verb + particle combinations that are complete without an object ('run around', 'sit down', 'fling open', 'come back')
+particle_verbs_intrans: [run_around, sit_down, stand_up, get_up, go_out, come_back, give_up, show_up, turn_up, break_down, calm_down, cool_down,
+                         slow_down, fall_apart, fall_over, wake_up, hurry_up, grow_up, back_off, take_off, set_off, drop_out, log_in, log_out,
+                         move_on, carry_on, hang_on, hold_on, catch_up, check_in, check_out, look_out, watch_out, work_out, pass_out, black_out]
+# verbs WordNet lists as intransitive-only but that do take cognate / measure objects or are often transitive in speech
+takes_object_rare: [run, walk, jump, swim, live, die, smile, laugh, dance, sleep, dream, sing, fly, sail, ride, race, climb, cross, flee]
+# verbs WordNet gives no 'Something ----s' frame for but whose subject is often inanimate in ordinary text
+inanimate_subject_ok: [cause, show, indicate, suggest, mean, require, need, include, contain, involve, affect, offer, provide, give, make, take,
+                       get, have, become, seem, appear, help, allow, let, keep, leave, bring, carry, hold, follow, lead, reveal, describe,
+                       explain, prove, demonstrate, represent, reflect, mention, say, tell, ask, want, like, know, hear]
+
+# --- nouns ---
+human_nouns: [person, people, man, men, woman, women, child, children, boy, girl, guy, lady, gentleman, baby, adult, teenager, kid, student,
+              teacher, doctor, nurse, driver, waiter, waitress, actor, actress, dancer, customer, cashier, guest, patient, pedestrian, senator,
+              professor, lawyer, author, friend, neighbor, neighbour, brother, sister, mother, father, son, daughter, uncle, aunt, nephew, niece,
+              cousin, grandmother, grandfather, grandson, granddaughter, husband, wife, boyfriend, girlfriend, boss, employee, manager,
+              worker, plumber, electrician, tutor, pupil, king, queen, president, politician, citizen, resident, visitor, tourist, member]
+given_names: []          # names_gender.json (mined from census name lists) is the main source

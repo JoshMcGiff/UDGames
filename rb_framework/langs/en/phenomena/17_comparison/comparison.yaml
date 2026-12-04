@@ -1,0 +1,16 @@
+# 17_comparison / comparison: degree marking of adjectives and adverbs (beyond BLiMP: everyday learner errors).
+- id: compare.double_comparative
+  level: hard
+  phenomenon: 17_comparison
+  feature: comparison
+  origin: y4
+  status: new
+  statement: "An adjective is compared once: 'bigger' or 'more expensive', not 'more bigger'."
+  good: {text: "This house is bigger.", split: constructed}
+  bad: {text: "This house is more bigger.", split: constructed}
+  blimp: []
+  kind: sequence
+  seq:
+    - {form: [more, most, less, least], upos: [ADV, ADJ]}
+    - {tag: [JJR, JJS, RBR, RBS], not: {form: [more, most, less, least, further, farther, later, earlier, elder, eldest, older, latter, lesser]}}
+  msg: "'{self} {target}': double comparison"
