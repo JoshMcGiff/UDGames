@@ -45,6 +45,16 @@ def cen_genitive_pairs(s):
 # from grammar_rules.py:3390 (verbatim)
 _OBJ_GEN_EXEMPT = {"teagaisc", "probháide"}
 
+# verbs that take no object: a genitive after them is never their object ('Cá ndeachaigh do líonta iascaigh?')
+_NO_OBJECT_VERBS = {"téigh", "tar", "imigh", "fan", "éirigh", "tit", "rith", "siúil", "suigh", "seas", "codail", "fill", "teith", "snámh"}
+
+
+def _noun_modifier(s, t):
+    """t follows 'article / possessive + noun' (do líonta iascaigh, an hata fir): it is that noun's genitive modifier, which is
+    right, whatever the parser attached it to"""
+    p, pp = _at(s, t.id - 1), _at(s, t.id - 2)
+    return p is not None and p.upos == "NOUN" and pp is not None and pp.upos == "DET"
+
 # from grammar_rules.py:3393 (verbatim)
 def gen_object_of_verb_pairs(s):
     """Fuair duine bás, not báis: a bare object of a finite verb is nominative; a form BuNaMo knows only as genitive cannot be it."""
@@ -54,6 +64,8 @@ def gen_object_of_verb_pairs(s):
             continue
         hd = _at(s, t.head)
         if hd is None or hd.upos != "VERB" or getattr(hd, "isvn", False) or _lc(hd).endswith(("tar", "thar", "fear", "tear", "far")):
+            continue
+        if (hd.lemma or "").lower() in _NO_OBJECT_VERBS or _noun_modifier(s, t):
             continue
         p = _at(s, t.id - 1)
         if p is None or p.upos in ("ADP", "DET", "ADJ", "NUM") or _kid_deprels(s, t):
@@ -82,6 +94,8 @@ def gen_after_verb_pairs(s):
     out = []
     for t in s.tokens:
         if not _gany(t) or _lc(t) in _OBJ_GEN_EXEMPT or not t.deprel.startswith(_OKD) or [d for d in _kid_deprels(s, t) if d not in ("conj", "cc", "punct")]:
+            continue
+        if _noun_modifier(s, t):
             continue
         p = _at(s, t.id - 1)
         n = _at(s, t.id + 1)
