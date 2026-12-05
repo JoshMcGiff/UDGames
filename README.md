@@ -1,11 +1,27 @@
 # UDGames
 
+<div align="center">
+
+<a href="https://www.youtube.com/watch?v=aaBEIFi4cAw"><img src="https://img.youtube.com/vi/aaBEIFi4cAw/maxresdefault.jpg" alt="UDTelephone demo video" width="80%"></a>
+
+**[▶️ Watch the demo video](https://www.youtube.com/watch?v=aaBEIFi4cAw)** &nbsp;·&nbsp; **[🎮 Download UDTelephone v1.0.0](https://github.com/JoshMcGiff/UDTelephone/releases/tag/v1.0.0)**
+
+</div>
+
 A language-independent rule bank for minimal-pair grammar checking over Universal Dependencies, with two language packs:
 
 - **Irish (`ga`)**: 440 rules filed by Irish BLiMP phenomenon, each flag carrying a difficulty tier and an explanation.
 - **English (`en`)**: 46 rules filed by BLiMP linguistic feature.
 
 Everything is in [`rb_framework/`](rb_framework/); its [README](rb_framework/README.md) has the full documentation.
+
+## Overview
+
+<div align="center">
+  <img src="./readme_assets/udgames_framework.png" alt="The UDGames framework: language packs, the check pipeline, and how UDTelephone uses it" width="100%">
+</div>
+
+UDGames is used by the language-learning game [UDTelephone](https://github.com/JoshMcGiff/UDTelephone) (server: [UDTelephone-server](https://github.com/JoshMcGiff/UDTelephone-server)).
 
 ## Quick start
 
