@@ -49,7 +49,7 @@ text and runs on the IDT treebank.
 
 ## Licence
 
-The code and the rules are MIT ([`rb_framework/LICENSE`](rb_framework/LICENSE)). Data keeps its own licence (listed in
+The code and the rules are MIT ([`LICENSE`](LICENSE)). Data keeps its own licence (listed in
 each pack's `lang.yaml`).
 
 ## Citation
